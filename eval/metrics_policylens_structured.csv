@@ -1,0 +1,2 @@
+collection,questions,recall_at_3,recall_at_5,recall_at_10,mrr
+policylens_structured,25,0.12,0.12,0.16,0.08571428571428572

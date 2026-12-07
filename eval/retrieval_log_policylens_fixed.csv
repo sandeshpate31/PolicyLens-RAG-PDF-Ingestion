@@ -1,0 +1,251 @@
+question_id,question,rank,score,doc_id,title,page_start,page_end,gold_doc_id,gold_page_start,gold_page_end,gold_hit,chunking_strategy
+Q01,Which disclosures must a lender provide before a digital loan is executed?,1,0.602783,170MD_7352c4e121,170MD_7352c4e121,94,95,154MD_85f5fe0a53,19,20,False,fixed
+Q01,Which disclosures must a lender provide before a digital loan is executed?,2,0.598999,154MD_85f5fe0a53,154MD_85f5fe0a53,24,25,154MD_85f5fe0a53,19,20,False,fixed
+Q01,Which disclosures must a lender provide before a digital loan is executed?,3,0.584429,154MD_85f5fe0a53,154MD_85f5fe0a53,25,26,154MD_85f5fe0a53,19,20,False,fixed
+Q01,Which disclosures must a lender provide before a digital loan is executed?,4,0.581851,170MD_7352c4e121,170MD_7352c4e121,161,161,154MD_85f5fe0a53,19,20,False,fixed
+Q01,Which disclosures must a lender provide before a digital loan is executed?,5,0.576246,154MD_85f5fe0a53,154MD_85f5fe0a53,8,10,154MD_85f5fe0a53,19,20,False,fixed
+Q01,Which disclosures must a lender provide before a digital loan is executed?,6,0.57118,154MD_85f5fe0a53,154MD_85f5fe0a53,20,21,154MD_85f5fe0a53,19,20,True,fixed
+Q01,Which disclosures must a lender provide before a digital loan is executed?,7,0.565828,166MD_aecb42e3e2,166MD_aecb42e3e2,22,24,154MD_85f5fe0a53,19,20,False,fixed
+Q01,Which disclosures must a lender provide before a digital loan is executed?,8,0.565611,151MD_10f85015b8,151MD_10f85015b8,355,357,154MD_85f5fe0a53,19,20,False,fixed
+Q01,Which disclosures must a lender provide before a digital loan is executed?,9,0.560555,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,17,19,154MD_85f5fe0a53,19,20,False,fixed
+Q01,Which disclosures must a lender provide before a digital loan is executed?,10,0.552438,160MD_47a1eb77ca,160MD_47a1eb77ca,24,26,154MD_85f5fe0a53,19,20,False,fixed
+Q02,What information must be included in the Key Facts Statement for a loan?,1,0.563482,156MD_f76e298cc8,156MD_f76e298cc8,69,70,170MD_7352c4e121,160,161,False,fixed
+Q02,What information must be included in the Key Facts Statement for a loan?,2,0.533058,164MD_d86180e248,164MD_d86180e248,9,11,170MD_7352c4e121,160,161,False,fixed
+Q02,What information must be included in the Key Facts Statement for a loan?,3,0.531099,164MD_d86180e248,164MD_d86180e248,7,9,170MD_7352c4e121,160,161,False,fixed
+Q02,What information must be included in the Key Facts Statement for a loan?,4,0.528987,167MD_ffb2488461,167MD_ffb2488461,61,63,170MD_7352c4e121,160,161,False,fixed
+Q02,What information must be included in the Key Facts Statement for a loan?,5,0.517618,160MD_47a1eb77ca,160MD_47a1eb77ca,21,22,170MD_7352c4e121,160,161,False,fixed
+Q02,What information must be included in the Key Facts Statement for a loan?,6,0.515987,151MD_10f85015b8,151MD_10f85015b8,355,357,170MD_7352c4e121,160,161,False,fixed
+Q02,What information must be included in the Key Facts Statement for a loan?,7,0.514167,156MD_f76e298cc8,156MD_f76e298cc8,12,13,170MD_7352c4e121,160,161,False,fixed
+Q02,What information must be included in the Key Facts Statement for a loan?,8,0.513227,151MD_10f85015b8,151MD_10f85015b8,315,317,170MD_7352c4e121,160,161,False,fixed
+Q02,What information must be included in the Key Facts Statement for a loan?,9,0.512963,151MD_10f85015b8,151MD_10f85015b8,310,312,170MD_7352c4e121,160,161,False,fixed
+Q02,What information must be included in the Key Facts Statement for a loan?,10,0.512183,159MD_1231dda2de,159MD_1231dda2de,29,31,170MD_7352c4e121,160,161,False,fixed
+Q03,What process applies to disbursing a digital loan to a borrower?,1,0.546723,170MD_7352c4e121,170MD_7352c4e121,161,161,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,59,60,False,fixed
+Q03,What process applies to disbursing a digital loan to a borrower?,2,0.536189,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,17,19,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,59,60,False,fixed
+Q03,What process applies to disbursing a digital loan to a borrower?,3,0.527404,154MD_85f5fe0a53,154MD_85f5fe0a53,8,10,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,59,60,False,fixed
+Q03,What process applies to disbursing a digital loan to a borrower?,4,0.521116,170MD_7352c4e121,170MD_7352c4e121,94,95,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,59,60,False,fixed
+Q03,What process applies to disbursing a digital loan to a borrower?,5,0.509095,170MD_7352c4e121,170MD_7352c4e121,105,106,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,59,60,False,fixed
+Q03,What process applies to disbursing a digital loan to a borrower?,6,0.492698,164MD_d86180e248,164MD_d86180e248,17,19,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,59,60,False,fixed
+Q03,What process applies to disbursing a digital loan to a borrower?,7,0.484494,154MD_85f5fe0a53,154MD_85f5fe0a53,57,58,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,59,60,False,fixed
+Q03,What process applies to disbursing a digital loan to a borrower?,8,0.483654,159MD_1231dda2de,159MD_1231dda2de,13,14,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,59,60,False,fixed
+Q03,What process applies to disbursing a digital loan to a borrower?,9,0.472467,166MD_aecb42e3e2,166MD_aecb42e3e2,18,19,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,59,60,False,fixed
+Q03,What process applies to disbursing a digital loan to a borrower?,10,0.465965,159MD_1231dda2de,159MD_1231dda2de,9,11,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,59,60,False,fixed
+Q04,Can a lending service provider collect repayments into its own bank account?,1,0.520434,157MD_378fd6761d,157MD_378fd6761d,3,5,171MD_f86e3712e6,38,39,False,fixed
+Q04,Can a lending service provider collect repayments into its own bank account?,2,0.506451,170MD_7352c4e121,170MD_7352c4e121,113,115,171MD_f86e3712e6,38,39,False,fixed
+Q04,Can a lending service provider collect repayments into its own bank account?,3,0.505576,154MD_85f5fe0a53,154MD_85f5fe0a53,11,12,171MD_f86e3712e6,38,39,False,fixed
+Q04,Can a lending service provider collect repayments into its own bank account?,4,0.500061,154MD_85f5fe0a53,154MD_85f5fe0a53,21,22,171MD_f86e3712e6,38,39,False,fixed
+Q04,Can a lending service provider collect repayments into its own bank account?,5,0.483913,159MD_1231dda2de,159MD_1231dda2de,30,32,171MD_f86e3712e6,38,39,False,fixed
+Q04,Can a lending service provider collect repayments into its own bank account?,6,0.482808,159MD_1231dda2de,159MD_1231dda2de,11,13,171MD_f86e3712e6,38,39,False,fixed
+Q04,Can a lending service provider collect repayments into its own bank account?,7,0.479086,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,17,19,171MD_f86e3712e6,38,39,False,fixed
+Q04,Can a lending service provider collect repayments into its own bank account?,8,0.476923,166MD_aecb42e3e2,166MD_aecb42e3e2,22,24,171MD_f86e3712e6,38,39,False,fixed
+Q04,Can a lending service provider collect repayments into its own bank account?,9,0.475961,154MD_85f5fe0a53,154MD_85f5fe0a53,33,34,171MD_f86e3712e6,38,39,False,fixed
+Q04,Can a lending service provider collect repayments into its own bank account?,10,0.473828,159MD_1231dda2de,159MD_1231dda2de,5,7,171MD_f86e3712e6,38,39,False,fixed
+Q05,What cooling-off or look-up period must be provided for a digital loan?,1,0.528512,164MD_d86180e248,164MD_d86180e248,17,19,170MD_7352c4e121,161,162,False,fixed
+Q05,What cooling-off or look-up period must be provided for a digital loan?,2,0.528114,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,17,19,170MD_7352c4e121,161,162,False,fixed
+Q05,What cooling-off or look-up period must be provided for a digital loan?,3,0.515163,165MD_3239013587,165MD_3239013587,18,19,170MD_7352c4e121,161,162,False,fixed
+Q05,What cooling-off or look-up period must be provided for a digital loan?,4,0.512396,164MD_d86180e248,164MD_d86180e248,7,9,170MD_7352c4e121,161,162,False,fixed
+Q05,What cooling-off or look-up period must be provided for a digital loan?,5,0.507418,154MD_85f5fe0a53,154MD_85f5fe0a53,8,10,170MD_7352c4e121,161,162,False,fixed
+Q05,What cooling-off or look-up period must be provided for a digital loan?,6,0.50558,173MD_414ca40948,173MD_414ca40948,75,76,170MD_7352c4e121,161,162,False,fixed
+Q05,What cooling-off or look-up period must be provided for a digital loan?,7,0.492189,164MD_d86180e248,164MD_d86180e248,11,12,170MD_7352c4e121,161,162,False,fixed
+Q05,What cooling-off or look-up period must be provided for a digital loan?,8,0.486711,167MD_ffb2488461,167MD_ffb2488461,56,59,170MD_7352c4e121,161,162,False,fixed
+Q05,What cooling-off or look-up period must be provided for a digital loan?,9,0.485966,170MD_7352c4e121,170MD_7352c4e121,96,97,170MD_7352c4e121,161,162,False,fixed
+Q05,What cooling-off or look-up period must be provided for a digital loan?,10,0.484194,167MD_ffb2488461,167MD_ffb2488461,65,67,170MD_7352c4e121,161,162,False,fixed
+Q06,What grievance redressal mechanism must a regulated entity provide?,1,0.606804,171MD_f86e3712e6,171MD_f86e3712e6,22,24,171MD_f86e3712e6,22,23,True,fixed
+Q06,What grievance redressal mechanism must a regulated entity provide?,2,0.599491,154MD_85f5fe0a53,154MD_85f5fe0a53,22,23,171MD_f86e3712e6,22,23,False,fixed
+Q06,What grievance redressal mechanism must a regulated entity provide?,3,0.568936,108MDINTERNALOMBUDSMANCC05402F77BE4F229B59877F341386A4_239aa233dd,108MDINTERNALOMBUDSMANCC05402F77BE4F229B59877F341386A4_239aa233dd,19,23,171MD_f86e3712e6,22,23,False,fixed
+Q06,What grievance redressal mechanism must a regulated entity provide?,4,0.560248,108MDINTERNALOMBUDSMANCC05402F77BE4F229B59877F341386A4_239aa233dd,108MDINTERNALOMBUDSMANCC05402F77BE4F229B59877F341386A4_239aa233dd,13,15,171MD_f86e3712e6,22,23,False,fixed
+Q06,What grievance redressal mechanism must a regulated entity provide?,5,0.535515,108MDINTERNALOMBUDSMANCC05402F77BE4F229B59877F341386A4_239aa233dd,108MDINTERNALOMBUDSMANCC05402F77BE4F229B59877F341386A4_239aa233dd,18,20,171MD_f86e3712e6,22,23,False,fixed
+Q06,What grievance redressal mechanism must a regulated entity provide?,6,0.530484,108MDINTERNALOMBUDSMANCC05402F77BE4F229B59877F341386A4_239aa233dd,108MDINTERNALOMBUDSMANCC05402F77BE4F229B59877F341386A4_239aa233dd,15,16,171MD_f86e3712e6,22,23,False,fixed
+Q06,What grievance redressal mechanism must a regulated entity provide?,7,0.513211,170MD_7352c4e121,170MD_7352c4e121,95,96,171MD_f86e3712e6,22,23,False,fixed
+Q06,What grievance redressal mechanism must a regulated entity provide?,8,0.502131,155MD_912d4cafbc,155MD_912d4cafbc,27,28,171MD_f86e3712e6,22,23,False,fixed
+Q06,What grievance redressal mechanism must a regulated entity provide?,9,0.501083,171MD_f86e3712e6,171MD_f86e3712e6,43,44,171MD_f86e3712e6,22,23,False,fixed
+Q06,What grievance redressal mechanism must a regulated entity provide?,10,0.499622,108MDINTERNALOMBUDSMANCC05402F77BE4F229B59877F341386A4_239aa233dd,108MDINTERNALOMBUDSMANCC05402F77BE4F229B59877F341386A4_239aa233dd,12,14,171MD_f86e3712e6,22,23,False,fixed
+Q07,What requirements apply to assessing a borrower's creditworthiness?,1,0.630501,170MD_7352c4e121,170MD_7352c4e121,93,94,157MD_378fd6761d,19,20,False,fixed
+Q07,What requirements apply to assessing a borrower's creditworthiness?,2,0.595757,164MD_d86180e248,164MD_d86180e248,7,9,157MD_378fd6761d,19,20,False,fixed
+Q07,What requirements apply to assessing a borrower's creditworthiness?,3,0.587248,154MD_85f5fe0a53,154MD_85f5fe0a53,42,44,157MD_378fd6761d,19,20,False,fixed
+Q07,What requirements apply to assessing a borrower's creditworthiness?,4,0.571898,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,49,50,157MD_378fd6761d,19,20,False,fixed
+Q07,What requirements apply to assessing a borrower's creditworthiness?,5,0.569135,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,59,61,157MD_378fd6761d,19,20,False,fixed
+Q07,What requirements apply to assessing a borrower's creditworthiness?,6,0.560559,154MD_85f5fe0a53,154MD_85f5fe0a53,77,79,157MD_378fd6761d,19,20,False,fixed
+Q07,What requirements apply to assessing a borrower's creditworthiness?,7,0.554831,157MD_378fd6761d,157MD_378fd6761d,10,12,157MD_378fd6761d,19,20,False,fixed
+Q07,What requirements apply to assessing a borrower's creditworthiness?,8,0.546309,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,17,19,157MD_378fd6761d,19,20,False,fixed
+Q07,What requirements apply to assessing a borrower's creditworthiness?,9,0.542348,167MD_ffb2488461,167MD_ffb2488461,65,67,157MD_378fd6761d,19,20,False,fixed
+Q07,What requirements apply to assessing a borrower's creditworthiness?,10,0.532998,166MD_aecb42e3e2,166MD_aecb42e3e2,21,23,157MD_378fd6761d,19,20,False,fixed
+Q08,What restrictions apply to use and sharing of borrower data by a lending app?,1,0.560275,154MD_85f5fe0a53,154MD_85f5fe0a53,23,24,156MD_f76e298cc8,8,9,False,fixed
+Q08,What restrictions apply to use and sharing of borrower data by a lending app?,2,0.491836,159MD_1231dda2de,159MD_1231dda2de,30,32,156MD_f76e298cc8,8,9,False,fixed
+Q08,What restrictions apply to use and sharing of borrower data by a lending app?,3,0.478286,154MD_85f5fe0a53,154MD_85f5fe0a53,8,10,156MD_f76e298cc8,8,9,False,fixed
+Q08,What restrictions apply to use and sharing of borrower data by a lending app?,4,0.476971,170MD_7352c4e121,170MD_7352c4e121,93,94,156MD_f76e298cc8,8,9,False,fixed
+Q08,What restrictions apply to use and sharing of borrower data by a lending app?,5,0.47298,154MD_85f5fe0a53,154MD_85f5fe0a53,42,44,156MD_f76e298cc8,8,9,False,fixed
+Q08,What restrictions apply to use and sharing of borrower data by a lending app?,6,0.462664,159MD_1231dda2de,159MD_1231dda2de,34,36,156MD_f76e298cc8,8,9,False,fixed
+Q08,What restrictions apply to use and sharing of borrower data by a lending app?,7,0.460939,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,20,21,156MD_f76e298cc8,8,9,False,fixed
+Q08,What restrictions apply to use and sharing of borrower data by a lending app?,8,0.454356,159MD_1231dda2de,159MD_1231dda2de,5,7,156MD_f76e298cc8,8,9,False,fixed
+Q08,What restrictions apply to use and sharing of borrower data by a lending app?,9,0.450499,154MD_85f5fe0a53,154MD_85f5fe0a53,24,25,156MD_f76e298cc8,8,9,False,fixed
+Q08,What restrictions apply to use and sharing of borrower data by a lending app?,10,0.449199,154MD_85f5fe0a53,154MD_85f5fe0a53,98,100,156MD_f76e298cc8,8,9,False,fixed
+Q09,Where must digital lending data be stored and what privacy disclosures are required?,1,0.615278,154MD_85f5fe0a53,154MD_85f5fe0a53,23,24,154MD_85f5fe0a53,24,25,True,fixed
+Q09,Where must digital lending data be stored and what privacy disclosures are required?,2,0.586912,154MD_85f5fe0a53,154MD_85f5fe0a53,24,25,154MD_85f5fe0a53,24,25,True,fixed
+Q09,Where must digital lending data be stored and what privacy disclosures are required?,3,0.532855,154MD_85f5fe0a53,154MD_85f5fe0a53,25,26,154MD_85f5fe0a53,24,25,True,fixed
+Q09,Where must digital lending data be stored and what privacy disclosures are required?,4,0.505349,154MD_85f5fe0a53,154MD_85f5fe0a53,20,21,154MD_85f5fe0a53,24,25,False,fixed
+Q09,Where must digital lending data be stored and what privacy disclosures are required?,5,0.489634,171MD_f86e3712e6,171MD_f86e3712e6,28,30,154MD_85f5fe0a53,24,25,False,fixed
+Q09,Where must digital lending data be stored and what privacy disclosures are required?,6,0.483591,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,66,68,154MD_85f5fe0a53,24,25,False,fixed
+Q09,Where must digital lending data be stored and what privacy disclosures are required?,7,0.4784,154MD_85f5fe0a53,154MD_85f5fe0a53,8,10,154MD_85f5fe0a53,24,25,False,fixed
+Q09,Where must digital lending data be stored and what privacy disclosures are required?,8,0.472683,154MD_85f5fe0a53,154MD_85f5fe0a53,18,19,154MD_85f5fe0a53,24,25,False,fixed
+Q09,Where must digital lending data be stored and what privacy disclosures are required?,9,0.467478,166MD_aecb42e3e2,166MD_aecb42e3e2,3,4,154MD_85f5fe0a53,24,25,False,fixed
+Q09,Where must digital lending data be stored and what privacy disclosures are required?,10,0.457335,169MD_a2f5e724f1,169MD_a2f5e724f1,52,54,154MD_85f5fe0a53,24,25,False,fixed
+Q10,What responsibilities apply when an NBFC appoints recovery agents?,1,0.560034,170MD_7352c4e121,170MD_7352c4e121,120,121,155MD_912d4cafbc,19,20,False,fixed
+Q10,What responsibilities apply when an NBFC appoints recovery agents?,2,0.517507,383MD14012026559E41DD96224880B75EDB2B96E4BD8B_a1d04be9b1,383MD14012026559E41DD96224880B75EDB2B96E4BD8B_a1d04be9b1,2,5,155MD_912d4cafbc,19,20,False,fixed
+Q10,What responsibilities apply when an NBFC appoints recovery agents?,3,0.495566,383MD14012026559E41DD96224880B75EDB2B96E4BD8B_a1d04be9b1,383MD14012026559E41DD96224880B75EDB2B96E4BD8B_a1d04be9b1,12,13,155MD_912d4cafbc,19,20,False,fixed
+Q10,What responsibilities apply when an NBFC appoints recovery agents?,4,0.492503,383MD14012026559E41DD96224880B75EDB2B96E4BD8B_a1d04be9b1,383MD14012026559E41DD96224880B75EDB2B96E4BD8B_a1d04be9b1,5,6,155MD_912d4cafbc,19,20,False,fixed
+Q10,What responsibilities apply when an NBFC appoints recovery agents?,5,0.489877,383MD14012026559E41DD96224880B75EDB2B96E4BD8B_a1d04be9b1,383MD14012026559E41DD96224880B75EDB2B96E4BD8B_a1d04be9b1,9,11,155MD_912d4cafbc,19,20,False,fixed
+Q10,What responsibilities apply when an NBFC appoints recovery agents?,6,0.483346,383MD14012026559E41DD96224880B75EDB2B96E4BD8B_a1d04be9b1,383MD14012026559E41DD96224880B75EDB2B96E4BD8B_a1d04be9b1,14,17,155MD_912d4cafbc,19,20,False,fixed
+Q10,What responsibilities apply when an NBFC appoints recovery agents?,7,0.479923,155MD_912d4cafbc,155MD_912d4cafbc,18,19,155MD_912d4cafbc,19,20,True,fixed
+Q10,What responsibilities apply when an NBFC appoints recovery agents?,8,0.475854,170MD_7352c4e121,170MD_7352c4e121,123,125,155MD_912d4cafbc,19,20,False,fixed
+Q10,What responsibilities apply when an NBFC appoints recovery agents?,9,0.475559,170MD_7352c4e121,170MD_7352c4e121,114,116,155MD_912d4cafbc,19,20,False,fixed
+Q10,What responsibilities apply when an NBFC appoints recovery agents?,10,0.466213,383MD14012026559E41DD96224880B75EDB2B96E4BD8B_a1d04be9b1,383MD14012026559E41DD96224880B75EDB2B96E4BD8B_a1d04be9b1,6,8,155MD_912d4cafbc,19,20,False,fixed
+Q11,What rules apply to penal charges in loan accounts?,1,0.767593,170MD_7352c4e121,170MD_7352c4e121,103,104,170MD_7352c4e121,101,102,False,fixed
+Q11,What rules apply to penal charges in loan accounts?,2,0.698776,170MD_7352c4e121,170MD_7352c4e121,102,103,170MD_7352c4e121,101,102,True,fixed
+Q11,What rules apply to penal charges in loan accounts?,3,0.661427,170MD_7352c4e121,170MD_7352c4e121,101,102,170MD_7352c4e121,101,102,True,fixed
+Q11,What rules apply to penal charges in loan accounts?,4,0.632304,170MD_7352c4e121,170MD_7352c4e121,92,93,170MD_7352c4e121,101,102,False,fixed
+Q11,What rules apply to penal charges in loan accounts?,5,0.622904,170MD_7352c4e121,170MD_7352c4e121,53,55,170MD_7352c4e121,101,102,False,fixed
+Q11,What rules apply to penal charges in loan accounts?,6,0.595648,166MD_aecb42e3e2,166MD_aecb42e3e2,13,15,170MD_7352c4e121,101,102,False,fixed
+Q11,What rules apply to penal charges in loan accounts?,7,0.576532,167MD_ffb2488461,167MD_ffb2488461,80,81,170MD_7352c4e121,101,102,False,fixed
+Q11,What rules apply to penal charges in loan accounts?,8,0.563284,170MD_7352c4e121,170MD_7352c4e121,112,113,170MD_7352c4e121,101,102,False,fixed
+Q11,What rules apply to penal charges in loan accounts?,9,0.561249,157MD_378fd6761d,157MD_378fd6761d,3,5,170MD_7352c4e121,101,102,False,fixed
+Q11,What rules apply to penal charges in loan accounts?,10,0.554474,155MD_912d4cafbc,155MD_912d4cafbc,14,15,170MD_7352c4e121,101,102,False,fixed
+Q12,When must property documents be returned after loan repayment?,1,0.675458,170MD_7352c4e121,170MD_7352c4e121,105,106,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,28,29,False,fixed
+Q12,When must property documents be returned after loan repayment?,2,0.509845,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,27,28,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,28,29,True,fixed
+Q12,When must property documents be returned after loan repayment?,3,0.488175,154MD_85f5fe0a53,154MD_85f5fe0a53,51,53,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,28,29,False,fixed
+Q12,When must property documents be returned after loan repayment?,4,0.473973,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,17,19,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,28,29,False,fixed
+Q12,When must property documents be returned after loan repayment?,5,0.46152,165MD_3239013587,165MD_3239013587,41,42,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,28,29,False,fixed
+Q12,When must property documents be returned after loan repayment?,6,0.451059,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,29,30,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,28,29,True,fixed
+Q12,When must property documents be returned after loan repayment?,7,0.447045,165MD_3239013587,165MD_3239013587,18,19,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,28,29,False,fixed
+Q12,When must property documents be returned after loan repayment?,8,0.442137,165MD_3239013587,165MD_3239013587,45,48,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,28,29,False,fixed
+Q12,When must property documents be returned after loan repayment?,9,0.438279,159MD_1231dda2de,159MD_1231dda2de,16,17,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,28,29,False,fixed
+Q12,When must property documents be returned after loan repayment?,10,0.435286,170MD_7352c4e121,170MD_7352c4e121,109,110,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,28,29,False,fixed
+Q13,What requirements apply when floating interest rates change on personal loans?,1,0.635007,161MD_3e9a0ff82e,161MD_3e9a0ff82e,14,16,170MD_7352c4e121,99,100,False,fixed
+Q13,What requirements apply when floating interest rates change on personal loans?,2,0.611723,170MD_7352c4e121,170MD_7352c4e121,104,105,170MD_7352c4e121,99,100,False,fixed
+Q13,What requirements apply when floating interest rates change on personal loans?,3,0.596659,161MD_3e9a0ff82e,161MD_3e9a0ff82e,5,7,170MD_7352c4e121,99,100,False,fixed
+Q13,What requirements apply when floating interest rates change on personal loans?,4,0.587124,173MD_414ca40948,173MD_414ca40948,75,76,170MD_7352c4e121,99,100,False,fixed
+Q13,What requirements apply when floating interest rates change on personal loans?,5,0.566304,170MD_7352c4e121,170MD_7352c4e121,100,101,170MD_7352c4e121,99,100,True,fixed
+Q13,What requirements apply when floating interest rates change on personal loans?,6,0.55239,153MD_583d15f1fd,153MD_583d15f1fd,16,18,170MD_7352c4e121,99,100,False,fixed
+Q13,What requirements apply when floating interest rates change on personal loans?,7,0.552026,161MD_3e9a0ff82e,161MD_3e9a0ff82e,2,4,170MD_7352c4e121,99,100,False,fixed
+Q13,What requirements apply when floating interest rates change on personal loans?,8,0.548317,173MD_414ca40948,173MD_414ca40948,90,91,170MD_7352c4e121,99,100,False,fixed
+Q13,What requirements apply when floating interest rates change on personal loans?,9,0.545456,161MD_3e9a0ff82e,161MD_3e9a0ff82e,12,14,170MD_7352c4e121,99,100,False,fixed
+Q13,What requirements apply when floating interest rates change on personal loans?,10,0.542826,151MD_10f85015b8,151MD_10f85015b8,37,38,170MD_7352c4e121,99,100,False,fixed
+Q14,What board-level oversight is expected for NBFC risk management?,1,0.579141,383MD14012026559E41DD96224880B75EDB2B96E4BD8B_a1d04be9b1,383MD14012026559E41DD96224880B75EDB2B96E4BD8B_a1d04be9b1,9,11,151MD_10f85015b8,391,392,False,fixed
+Q14,What board-level oversight is expected for NBFC risk management?,2,0.565867,169MD_a2f5e724f1,169MD_a2f5e724f1,17,20,151MD_10f85015b8,391,392,False,fixed
+Q14,What board-level oversight is expected for NBFC risk management?,3,0.561768,383MD14012026559E41DD96224880B75EDB2B96E4BD8B_a1d04be9b1,383MD14012026559E41DD96224880B75EDB2B96E4BD8B_a1d04be9b1,2,5,151MD_10f85015b8,391,392,False,fixed
+Q14,What board-level oversight is expected for NBFC risk management?,4,0.556328,383MD14012026559E41DD96224880B75EDB2B96E4BD8B_a1d04be9b1,383MD14012026559E41DD96224880B75EDB2B96E4BD8B_a1d04be9b1,5,6,151MD_10f85015b8,391,392,False,fixed
+Q14,What board-level oversight is expected for NBFC risk management?,5,0.5526,149MD_f66b371b2d,149MD_f66b371b2d,10,11,151MD_10f85015b8,391,392,False,fixed
+Q14,What board-level oversight is expected for NBFC risk management?,6,0.544794,151MD_10f85015b8,151MD_10f85015b8,253,255,151MD_10f85015b8,391,392,False,fixed
+Q14,What board-level oversight is expected for NBFC risk management?,7,0.541594,151MD_10f85015b8,151MD_10f85015b8,256,257,151MD_10f85015b8,391,392,False,fixed
+Q14,What board-level oversight is expected for NBFC risk management?,8,0.538453,154MD_85f5fe0a53,154MD_85f5fe0a53,104,106,151MD_10f85015b8,391,392,False,fixed
+Q14,What board-level oversight is expected for NBFC risk management?,9,0.534809,108MDINTERNALOMBUDSMANCC05402F77BE4F229B59877F341386A4_239aa233dd,108MDINTERNALOMBUDSMANCC05402F77BE4F229B59877F341386A4_239aa233dd,4,6,151MD_10f85015b8,391,392,False,fixed
+Q14,What board-level oversight is expected for NBFC risk management?,10,0.529368,162MD_994fb29ddc,162MD_994fb29ddc,11,13,151MD_10f85015b8,391,392,False,fixed
+Q15,What fraud risk management controls should an NBFC establish?,1,0.561881,383MD14012026559E41DD96224880B75EDB2B96E4BD8B_a1d04be9b1,383MD14012026559E41DD96224880B75EDB2B96E4BD8B_a1d04be9b1,2,5,151MD_10f85015b8,289,290,False,fixed
+Q15,What fraud risk management controls should an NBFC establish?,2,0.549322,154MD_85f5fe0a53,154MD_85f5fe0a53,105,107,151MD_10f85015b8,289,290,False,fixed
+Q15,What fraud risk management controls should an NBFC establish?,3,0.545942,151MD_10f85015b8,151MD_10f85015b8,258,259,151MD_10f85015b8,289,290,False,fixed
+Q15,What fraud risk management controls should an NBFC establish?,4,0.524282,173MD_414ca40948,173MD_414ca40948,52,54,151MD_10f85015b8,289,290,False,fixed
+Q15,What fraud risk management controls should an NBFC establish?,5,0.500782,108MDINTERNALOMBUDSMANCC05402F77BE4F229B59877F341386A4_239aa233dd,108MDINTERNALOMBUDSMANCC05402F77BE4F229B59877F341386A4_239aa233dd,4,6,151MD_10f85015b8,289,290,False,fixed
+Q15,What fraud risk management controls should an NBFC establish?,6,0.500376,154MD_85f5fe0a53,154MD_85f5fe0a53,103,105,151MD_10f85015b8,289,290,False,fixed
+Q15,What fraud risk management controls should an NBFC establish?,7,0.500355,154MD_85f5fe0a53,154MD_85f5fe0a53,104,106,151MD_10f85015b8,289,290,False,fixed
+Q15,What fraud risk management controls should an NBFC establish?,8,0.496005,143MD_0909eadd68,143MD_0909eadd68,18,20,151MD_10f85015b8,289,290,False,fixed
+Q15,What fraud risk management controls should an NBFC establish?,9,0.493057,173MD_414ca40948,173MD_414ca40948,54,56,151MD_10f85015b8,289,290,False,fixed
+Q15,What fraud risk management controls should an NBFC establish?,10,0.491582,383MD14012026559E41DD96224880B75EDB2B96E4BD8B_a1d04be9b1,383MD14012026559E41DD96224880B75EDB2B96E4BD8B_a1d04be9b1,12,13,151MD_10f85015b8,289,290,False,fixed
+Q16,"If a borrower asks how their repayment history reaches credit bureaus, what must the lender do? PARAPHRASED",1,0.548261,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,17,19,154MD_85f5fe0a53,33,34,False,fixed
+Q16,"If a borrower asks how their repayment history reaches credit bureaus, what must the lender do? PARAPHRASED",2,0.517025,164MD_d86180e248,164MD_d86180e248,7,9,154MD_85f5fe0a53,33,34,False,fixed
+Q16,"If a borrower asks how their repayment history reaches credit bureaus, what must the lender do? PARAPHRASED",3,0.498827,165MD_3239013587,165MD_3239013587,18,19,154MD_85f5fe0a53,33,34,False,fixed
+Q16,"If a borrower asks how their repayment history reaches credit bureaus, what must the lender do? PARAPHRASED",4,0.476869,170MD_7352c4e121,170MD_7352c4e121,93,94,154MD_85f5fe0a53,33,34,False,fixed
+Q16,"If a borrower asks how their repayment history reaches credit bureaus, what must the lender do? PARAPHRASED",5,0.475079,166MD_aecb42e3e2,166MD_aecb42e3e2,18,19,154MD_85f5fe0a53,33,34,False,fixed
+Q16,"If a borrower asks how their repayment history reaches credit bureaus, what must the lender do? PARAPHRASED",6,0.468599,165MD_3239013587,165MD_3239013587,5,6,154MD_85f5fe0a53,33,34,False,fixed
+Q16,"If a borrower asks how their repayment history reaches credit bureaus, what must the lender do? PARAPHRASED",7,0.463701,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,60,62,154MD_85f5fe0a53,33,34,False,fixed
+Q16,"If a borrower asks how their repayment history reaches credit bureaus, what must the lender do? PARAPHRASED",8,0.462947,167MD_ffb2488461,167MD_ffb2488461,61,63,154MD_85f5fe0a53,33,34,False,fixed
+Q16,"If a borrower asks how their repayment history reaches credit bureaus, what must the lender do? PARAPHRASED",9,0.461387,170MD_7352c4e121,170MD_7352c4e121,113,115,154MD_85f5fe0a53,33,34,False,fixed
+Q16,"If a borrower asks how their repayment history reaches credit bureaus, what must the lender do? PARAPHRASED",10,0.461208,164MD_d86180e248,164MD_d86180e248,17,19,154MD_85f5fe0a53,33,34,False,fixed
+Q17,What cash disbursement limit applies to the relevant loan product? TABLE VALUE,1,0.518803,164MD_d86180e248,164MD_d86180e248,46,47,472MDACBA450D67234F52BA2983DA6AED9DFC_913cec2048,41,42,False,fixed
+Q17,What cash disbursement limit applies to the relevant loan product? TABLE VALUE,2,0.505482,154MD_85f5fe0a53,154MD_85f5fe0a53,45,47,472MDACBA450D67234F52BA2983DA6AED9DFC_913cec2048,41,42,False,fixed
+Q17,What cash disbursement limit applies to the relevant loan product? TABLE VALUE,3,0.504826,156MD_f76e298cc8,156MD_f76e298cc8,55,58,472MDACBA450D67234F52BA2983DA6AED9DFC_913cec2048,41,42,False,fixed
+Q17,What cash disbursement limit applies to the relevant loan product? TABLE VALUE,4,0.492615,163MD_f7ead6579b,163MD_f7ead6579b,73,74,472MDACBA450D67234F52BA2983DA6AED9DFC_913cec2048,41,42,False,fixed
+Q17,What cash disbursement limit applies to the relevant loan product? TABLE VALUE,5,0.491056,157MD_378fd6761d,157MD_378fd6761d,44,47,472MDACBA450D67234F52BA2983DA6AED9DFC_913cec2048,41,42,False,fixed
+Q17,What cash disbursement limit applies to the relevant loan product? TABLE VALUE,6,0.489856,157MD_378fd6761d,157MD_378fd6761d,20,22,472MDACBA450D67234F52BA2983DA6AED9DFC_913cec2048,41,42,False,fixed
+Q17,What cash disbursement limit applies to the relevant loan product? TABLE VALUE,7,0.488835,158MD_63b065ffb9,158MD_63b065ffb9,7,8,472MDACBA450D67234F52BA2983DA6AED9DFC_913cec2048,41,42,False,fixed
+Q17,What cash disbursement limit applies to the relevant loan product? TABLE VALUE,8,0.485343,170MD_7352c4e121,170MD_7352c4e121,93,94,472MDACBA450D67234F52BA2983DA6AED9DFC_913cec2048,41,42,False,fixed
+Q17,What cash disbursement limit applies to the relevant loan product? TABLE VALUE,9,0.482876,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,33,34,472MDACBA450D67234F52BA2983DA6AED9DFC_913cec2048,41,42,False,fixed
+Q17,What cash disbursement limit applies to the relevant loan product? TABLE VALUE,10,0.480268,154MD_85f5fe0a53,154MD_85f5fe0a53,42,44,472MDACBA450D67234F52BA2983DA6AED9DFC_913cec2048,41,42,False,fixed
+Q18,What rate or percentage is specified in the relevant prudential norms table? TABLE VALUE,1,0.478416,474MD4DC544D5A93B4A8CA3ECBF1AD165EA13_ee6c4616f8,474MD4DC544D5A93B4A8CA3ECBF1AD165EA13_ee6c4616f8,26,28,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,46,47,False,fixed
+Q18,What rate or percentage is specified in the relevant prudential norms table? TABLE VALUE,2,0.468305,159MD_1231dda2de,159MD_1231dda2de,32,33,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,46,47,False,fixed
+Q18,What rate or percentage is specified in the relevant prudential norms table? TABLE VALUE,3,0.465468,154MD_85f5fe0a53,154MD_85f5fe0a53,97,98,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,46,47,False,fixed
+Q18,What rate or percentage is specified in the relevant prudential norms table? TABLE VALUE,4,0.461461,173MD_414ca40948,173MD_414ca40948,100,101,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,46,47,False,fixed
+Q18,What rate or percentage is specified in the relevant prudential norms table? TABLE VALUE,5,0.459452,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,30,32,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,46,47,False,fixed
+Q18,What rate or percentage is specified in the relevant prudential norms table? TABLE VALUE,6,0.458052,474MD4DC544D5A93B4A8CA3ECBF1AD165EA13_ee6c4616f8,474MD4DC544D5A93B4A8CA3ECBF1AD165EA13_ee6c4616f8,8,10,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,46,47,False,fixed
+Q18,What rate or percentage is specified in the relevant prudential norms table? TABLE VALUE,7,0.450876,151MD_10f85015b8,151MD_10f85015b8,216,218,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,46,47,False,fixed
+Q18,What rate or percentage is specified in the relevant prudential norms table? TABLE VALUE,8,0.444353,162MD_994fb29ddc,162MD_994fb29ddc,44,46,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,46,47,False,fixed
+Q18,What rate or percentage is specified in the relevant prudential norms table? TABLE VALUE,9,0.439175,164MD_d86180e248,164MD_d86180e248,33,34,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,46,47,False,fixed
+Q18,What rate or percentage is specified in the relevant prudential norms table? TABLE VALUE,10,0.431392,167MD_ffb2488461,167MD_ffb2488461,76,78,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,46,47,False,fixed
+Q19,What exposure limit is specified for the applicable category? TABLE VALUE,1,0.487224,158MD_63b065ffb9,158MD_63b065ffb9,32,33,151MD_10f85015b8,330,331,False,fixed
+Q19,What exposure limit is specified for the applicable category? TABLE VALUE,2,0.462735,158MD_63b065ffb9,158MD_63b065ffb9,43,45,151MD_10f85015b8,330,331,False,fixed
+Q19,What exposure limit is specified for the applicable category? TABLE VALUE,3,0.460884,158MD_63b065ffb9,158MD_63b065ffb9,8,10,151MD_10f85015b8,330,331,False,fixed
+Q19,What exposure limit is specified for the applicable category? TABLE VALUE,4,0.459606,160MD_47a1eb77ca,160MD_47a1eb77ca,27,28,151MD_10f85015b8,330,331,False,fixed
+Q19,What exposure limit is specified for the applicable category? TABLE VALUE,5,0.450932,151MD_10f85015b8,151MD_10f85015b8,175,177,151MD_10f85015b8,330,331,False,fixed
+Q19,What exposure limit is specified for the applicable category? TABLE VALUE,6,0.44257,158MD_63b065ffb9,158MD_63b065ffb9,34,37,151MD_10f85015b8,330,331,False,fixed
+Q19,What exposure limit is specified for the applicable category? TABLE VALUE,7,0.427505,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,23,24,151MD_10f85015b8,330,331,False,fixed
+Q19,What exposure limit is specified for the applicable category? TABLE VALUE,8,0.425666,151MD_10f85015b8,151MD_10f85015b8,342,343,151MD_10f85015b8,330,331,False,fixed
+Q19,What exposure limit is specified for the applicable category? TABLE VALUE,9,0.419613,154MD_85f5fe0a53,154MD_85f5fe0a53,60,61,151MD_10f85015b8,330,331,False,fixed
+Q19,What exposure limit is specified for the applicable category? TABLE VALUE,10,0.416601,158MD_63b065ffb9,158MD_63b065ffb9,49,50,151MD_10f85015b8,330,331,False,fixed
+Q20,What timeline or monetary threshold appears in the compliance table? TABLE VALUE,1,0.537424,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,44,45,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,46,47,False,fixed
+Q20,What timeline or monetary threshold appears in the compliance table? TABLE VALUE,2,0.536838,173MD_414ca40948,173MD_414ca40948,100,101,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,46,47,False,fixed
+Q20,What timeline or monetary threshold appears in the compliance table? TABLE VALUE,3,0.516268,173MD_414ca40948,173MD_414ca40948,89,90,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,46,47,False,fixed
+Q20,What timeline or monetary threshold appears in the compliance table? TABLE VALUE,4,0.491881,151MD_10f85015b8,151MD_10f85015b8,124,126,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,46,47,False,fixed
+Q20,What timeline or monetary threshold appears in the compliance table? TABLE VALUE,5,0.483815,474MD4DC544D5A93B4A8CA3ECBF1AD165EA13_ee6c4616f8,474MD4DC544D5A93B4A8CA3ECBF1AD165EA13_ee6c4616f8,26,28,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,46,47,False,fixed
+Q20,What timeline or monetary threshold appears in the compliance table? TABLE VALUE,6,0.482328,167MD_ffb2488461,167MD_ffb2488461,46,48,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,46,47,False,fixed
+Q20,What timeline or monetary threshold appears in the compliance table? TABLE VALUE,7,0.478921,151MD_10f85015b8,151MD_10f85015b8,40,42,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,46,47,False,fixed
+Q20,What timeline or monetary threshold appears in the compliance table? TABLE VALUE,8,0.478285,151MD_10f85015b8,151MD_10f85015b8,376,377,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,46,47,False,fixed
+Q20,What timeline or monetary threshold appears in the compliance table? TABLE VALUE,9,0.47805,151MD_10f85015b8,151MD_10f85015b8,385,386,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,46,47,False,fixed
+Q20,What timeline or monetary threshold appears in the compliance table? TABLE VALUE,10,0.474876,29MD8B47C911ECA14450AACBAEF6D7981EF8_5363500c09,29MD8B47C911ECA14450AACBAEF6D7981EF8_5363500c09,61,64,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,46,47,False,fixed
+Q21,What capital or provisioning percentage is prescribed in the schedule? TABLE VALUE,1,0.519583,167MD_ffb2488461,167MD_ffb2488461,119,120,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,46,47,False,fixed
+Q21,What capital or provisioning percentage is prescribed in the schedule? TABLE VALUE,2,0.503786,157MD_378fd6761d,157MD_378fd6761d,29,31,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,46,47,False,fixed
+Q21,What capital or provisioning percentage is prescribed in the schedule? TABLE VALUE,3,0.47796,387MD1003202698CBFA3D29254532B33C97C231B6F7D8_15f0b85d32,387MD1003202698CBFA3D29254532B33C97C231B6F7D8_15f0b85d32,7,11,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,46,47,False,fixed
+Q21,What capital or provisioning percentage is prescribed in the schedule? TABLE VALUE,4,0.455822,151MD_10f85015b8,151MD_10f85015b8,72,74,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,46,47,False,fixed
+Q21,What capital or provisioning percentage is prescribed in the schedule? TABLE VALUE,5,0.454293,151MD_10f85015b8,151MD_10f85015b8,216,218,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,46,47,False,fixed
+Q21,What capital or provisioning percentage is prescribed in the schedule? TABLE VALUE,6,0.452103,391MD10032026DEA2C866625C478D9F4CC695FCA60B68_6c4f01a4ff,391MD10032026DEA2C866625C478D9F4CC695FCA60B68_6c4f01a4ff,7,9,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,46,47,False,fixed
+Q21,What capital or provisioning percentage is prescribed in the schedule? TABLE VALUE,7,0.448237,173MD_414ca40948,173MD_414ca40948,89,90,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,46,47,False,fixed
+Q21,What capital or provisioning percentage is prescribed in the schedule? TABLE VALUE,8,0.444001,149MD_f66b371b2d,149MD_f66b371b2d,32,34,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,46,47,False,fixed
+Q21,What capital or provisioning percentage is prescribed in the schedule? TABLE VALUE,9,0.433882,162MD_994fb29ddc,162MD_994fb29ddc,89,91,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,46,47,False,fixed
+Q21,What capital or provisioning percentage is prescribed in the schedule? TABLE VALUE,10,0.431317,163MD_f7ead6579b,163MD_f7ead6579b,124,126,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,46,47,False,fixed
+Q22,"In plain language, what must the lender tell a customer before signing the loan? PARAPHRASED",1,0.560225,170MD_7352c4e121,170MD_7352c4e121,112,113,170MD_7352c4e121,69,70,False,fixed
+Q22,"In plain language, what must the lender tell a customer before signing the loan? PARAPHRASED",2,0.551429,159MD_1231dda2de,159MD_1231dda2de,30,32,170MD_7352c4e121,69,70,False,fixed
+Q22,"In plain language, what must the lender tell a customer before signing the loan? PARAPHRASED",3,0.526324,170MD_7352c4e121,170MD_7352c4e121,93,94,170MD_7352c4e121,69,70,False,fixed
+Q22,"In plain language, what must the lender tell a customer before signing the loan? PARAPHRASED",4,0.509199,154MD_85f5fe0a53,154MD_85f5fe0a53,19,20,170MD_7352c4e121,69,70,False,fixed
+Q22,"In plain language, what must the lender tell a customer before signing the loan? PARAPHRASED",5,0.508856,170MD_7352c4e121,170MD_7352c4e121,108,109,170MD_7352c4e121,69,70,False,fixed
+Q22,"In plain language, what must the lender tell a customer before signing the loan? PARAPHRASED",6,0.497515,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,17,19,170MD_7352c4e121,69,70,False,fixed
+Q22,"In plain language, what must the lender tell a customer before signing the loan? PARAPHRASED",7,0.495523,170MD_7352c4e121,170MD_7352c4e121,7,9,170MD_7352c4e121,69,70,False,fixed
+Q22,"In plain language, what must the lender tell a customer before signing the loan? PARAPHRASED",8,0.495215,159MD_1231dda2de,159MD_1231dda2de,29,31,170MD_7352c4e121,69,70,False,fixed
+Q22,"In plain language, what must the lender tell a customer before signing the loan? PARAPHRASED",9,0.491664,160MD_47a1eb77ca,160MD_47a1eb77ca,24,26,170MD_7352c4e121,69,70,False,fixed
+Q22,"In plain language, what must the lender tell a customer before signing the loan? PARAPHRASED",10,0.487443,154MD_85f5fe0a53,154MD_85f5fe0a53,20,21,170MD_7352c4e121,69,70,False,fixed
+Q23,"If a loan app partner is involved, who is responsible for compliance? PARAPHRASED",1,0.579731,170MD_7352c4e121,170MD_7352c4e121,161,161,29MD8B47C911ECA14450AACBAEF6D7981EF8_5363500c09,49,50,False,fixed
+Q23,"If a loan app partner is involved, who is responsible for compliance? PARAPHRASED",2,0.567154,159MD_1231dda2de,159MD_1231dda2de,30,32,29MD8B47C911ECA14450AACBAEF6D7981EF8_5363500c09,49,50,False,fixed
+Q23,"If a loan app partner is involved, who is responsible for compliance? PARAPHRASED",3,0.506194,166MD_aecb42e3e2,166MD_aecb42e3e2,22,24,29MD8B47C911ECA14450AACBAEF6D7981EF8_5363500c09,49,50,False,fixed
+Q23,"If a loan app partner is involved, who is responsible for compliance? PARAPHRASED",4,0.502458,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,42,43,29MD8B47C911ECA14450AACBAEF6D7981EF8_5363500c09,49,50,False,fixed
+Q23,"If a loan app partner is involved, who is responsible for compliance? PARAPHRASED",5,0.496388,160MD_47a1eb77ca,160MD_47a1eb77ca,12,13,29MD8B47C911ECA14450AACBAEF6D7981EF8_5363500c09,49,50,False,fixed
+Q23,"If a loan app partner is involved, who is responsible for compliance? PARAPHRASED",6,0.487151,154MD_85f5fe0a53,154MD_85f5fe0a53,25,26,29MD8B47C911ECA14450AACBAEF6D7981EF8_5363500c09,49,50,False,fixed
+Q23,"If a loan app partner is involved, who is responsible for compliance? PARAPHRASED",7,0.481635,158MD_63b065ffb9,158MD_63b065ffb9,12,13,29MD8B47C911ECA14450AACBAEF6D7981EF8_5363500c09,49,50,False,fixed
+Q23,"If a loan app partner is involved, who is responsible for compliance? PARAPHRASED",8,0.481173,148MD_93a1d30e42,148MD_93a1d30e42,20,22,29MD8B47C911ECA14450AACBAEF6D7981EF8_5363500c09,49,50,False,fixed
+Q23,"If a loan app partner is involved, who is responsible for compliance? PARAPHRASED",9,0.4732,170MD_7352c4e121,170MD_7352c4e121,94,95,29MD8B47C911ECA14450AACBAEF6D7981EF8_5363500c09,49,50,False,fixed
+Q23,"If a loan app partner is involved, who is responsible for compliance? PARAPHRASED",10,0.472707,154MD_85f5fe0a53,154MD_85f5fe0a53,11,12,29MD8B47C911ECA14450AACBAEF6D7981EF8_5363500c09,49,50,False,fixed
+Q24,What should a borrower do to complain about a digital loan provider? PARAPHRASED,1,0.495861,154MD_85f5fe0a53,154MD_85f5fe0a53,8,10,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,60,61,False,fixed
+Q24,What should a borrower do to complain about a digital loan provider? PARAPHRASED,2,0.474193,154MD_85f5fe0a53,154MD_85f5fe0a53,25,26,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,60,61,False,fixed
+Q24,What should a borrower do to complain about a digital loan provider? PARAPHRASED,3,0.467506,170MD_7352c4e121,170MD_7352c4e121,161,161,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,60,61,False,fixed
+Q24,What should a borrower do to complain about a digital loan provider? PARAPHRASED,4,0.467311,154MD_85f5fe0a53,154MD_85f5fe0a53,20,21,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,60,61,False,fixed
+Q24,What should a borrower do to complain about a digital loan provider? PARAPHRASED,5,0.44399,154MD_85f5fe0a53,154MD_85f5fe0a53,22,23,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,60,61,False,fixed
+Q24,What should a borrower do to complain about a digital loan provider? PARAPHRASED,6,0.441437,171MD_f86e3712e6,171MD_f86e3712e6,22,24,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,60,61,False,fixed
+Q24,What should a borrower do to complain about a digital loan provider? PARAPHRASED,7,0.441143,154MD_85f5fe0a53,154MD_85f5fe0a53,24,25,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,60,61,False,fixed
+Q24,What should a borrower do to complain about a digital loan provider? PARAPHRASED,8,0.435354,170MD_7352c4e121,170MD_7352c4e121,112,113,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,60,61,False,fixed
+Q24,What should a borrower do to complain about a digital loan provider? PARAPHRASED,9,0.432704,166MD_aecb42e3e2,166MD_aecb42e3e2,3,4,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,60,61,False,fixed
+Q24,What should a borrower do to complain about a digital loan provider? PARAPHRASED,10,0.424343,380MD14012026DAD56B73DC944F02AEA4530EC779AD7F_cac4244ff5,380MD14012026DAD56B73DC944F02AEA4530EC779AD7F_cac4244ff5,2,3,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,60,61,False,fixed
+Q25,Can the app partner hold the borrower's money before passing it to the lender? PARAPHRASED,1,0.487034,159MD_1231dda2de,159MD_1231dda2de,30,32,154MD_85f5fe0a53,33,34,False,fixed
+Q25,Can the app partner hold the borrower's money before passing it to the lender? PARAPHRASED,2,0.486577,154MD_85f5fe0a53,154MD_85f5fe0a53,33,34,154MD_85f5fe0a53,33,34,True,fixed
+Q25,Can the app partner hold the borrower's money before passing it to the lender? PARAPHRASED,3,0.481825,159MD_1231dda2de,159MD_1231dda2de,33,34,154MD_85f5fe0a53,33,34,False,fixed
+Q25,Can the app partner hold the borrower's money before passing it to the lender? PARAPHRASED,4,0.480706,159MD_1231dda2de,159MD_1231dda2de,5,7,154MD_85f5fe0a53,33,34,False,fixed
+Q25,Can the app partner hold the borrower's money before passing it to the lender? PARAPHRASED,5,0.474583,159MD_1231dda2de,159MD_1231dda2de,9,11,154MD_85f5fe0a53,33,34,False,fixed
+Q25,Can the app partner hold the borrower's money before passing it to the lender? PARAPHRASED,6,0.471849,154MD_85f5fe0a53,154MD_85f5fe0a53,8,10,154MD_85f5fe0a53,33,34,False,fixed
+Q25,Can the app partner hold the borrower's money before passing it to the lender? PARAPHRASED,7,0.45184,170MD_7352c4e121,170MD_7352c4e121,161,161,154MD_85f5fe0a53,33,34,False,fixed
+Q25,Can the app partner hold the borrower's money before passing it to the lender? PARAPHRASED,8,0.445673,166MD_aecb42e3e2,166MD_aecb42e3e2,8,10,154MD_85f5fe0a53,33,34,False,fixed
+Q25,Can the app partner hold the borrower's money before passing it to the lender? PARAPHRASED,9,0.442763,170MD_7352c4e121,170MD_7352c4e121,106,107,154MD_85f5fe0a53,33,34,False,fixed
+Q25,Can the app partner hold the borrower's money before passing it to the lender? PARAPHRASED,10,0.436985,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,20,21,154MD_85f5fe0a53,33,34,False,fixed

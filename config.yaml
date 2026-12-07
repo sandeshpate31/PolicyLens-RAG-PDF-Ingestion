@@ -1,0 +1,15 @@
+﻿paths:
+  index_dir: index
+  log_dir: logs
+embedding:
+  model_name: sentence-transformers/all-MiniLM-L6-v2
+  batch_size: 32
+parser:
+  scanned_text_threshold: 40
+  enable_ocr: true
+  tesseract_cmd: 'C:\Program Files\Tesseract-OCR\tesseract.exe'
+chunking:
+  fixed_words: 450
+  fixed_overlap: 80
+  structured_max_words: 550
+  structured_min_words: 80

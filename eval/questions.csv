@@ -1,0 +1,26 @@
+question_id,question,gold_doc_id,gold_filename,gold_page_start,gold_page_end,issuer
+Q01,Which disclosures must a lender provide before a digital loan is executed?,154MD_85f5fe0a53,154MD_85f5fe0a53.pdf,19,20,Reserve Bank of India
+Q02,What information must be included in the Key Facts Statement for a loan?,170MD_7352c4e121,170MD_7352c4e121.pdf,160,161,Reserve Bank of India
+Q03,What process applies to disbursing a digital loan to a borrower?,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7.pdf,59,60,Reserve Bank of India
+Q04,Can a lending service provider collect repayments into its own bank account?,171MD_f86e3712e6,171MD_f86e3712e6.pdf,38,39,Reserve Bank of India
+Q05,What cooling-off or look-up period must be provided for a digital loan?,170MD_7352c4e121,170MD_7352c4e121.pdf,161,162,Reserve Bank of India
+Q06,What grievance redressal mechanism must a regulated entity provide?,171MD_f86e3712e6,171MD_f86e3712e6.pdf,22,23,Reserve Bank of India
+Q07,What requirements apply to assessing a borrower's creditworthiness?,157MD_378fd6761d,157MD_378fd6761d.pdf,19,20,Reserve Bank of India
+Q08,What restrictions apply to use and sharing of borrower data by a lending app?,156MD_f76e298cc8,156MD_f76e298cc8.pdf,8,9,Reserve Bank of India
+Q09,Where must digital lending data be stored and what privacy disclosures are required?,154MD_85f5fe0a53,154MD_85f5fe0a53.pdf,24,25,Reserve Bank of India
+Q10,What responsibilities apply when an NBFC appoints recovery agents?,155MD_912d4cafbc,155MD_912d4cafbc.pdf,19,20,Reserve Bank of India
+Q11,What rules apply to penal charges in loan accounts?,170MD_7352c4e121,170MD_7352c4e121.pdf,101,102,Reserve Bank of India
+Q12,When must property documents be returned after loan repayment?,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b.pdf,28,29,Reserve Bank of India
+Q13,What requirements apply when floating interest rates change on personal loans?,170MD_7352c4e121,170MD_7352c4e121.pdf,99,100,Reserve Bank of India
+Q14,What board-level oversight is expected for NBFC risk management?,151MD_10f85015b8,151MD_10f85015b8.pdf,391,392,Reserve Bank of India
+Q15,What fraud risk management controls should an NBFC establish?,151MD_10f85015b8,151MD_10f85015b8.pdf,289,290,Reserve Bank of India
+Q16,"If a borrower asks how their repayment history reaches credit bureaus, what must the lender do? PARAPHRASED",154MD_85f5fe0a53,154MD_85f5fe0a53.pdf,33,34,Reserve Bank of India
+Q17,What cash disbursement limit applies to the relevant loan product? TABLE VALUE,472MDACBA450D67234F52BA2983DA6AED9DFC_913cec2048,472MDACBA450D67234F52BA2983DA6AED9DFC_913cec2048.pdf,41,42,Reserve Bank of India
+Q18,What rate or percentage is specified in the relevant prudential norms table? TABLE VALUE,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7.pdf,46,47,Reserve Bank of India
+Q19,What exposure limit is specified for the applicable category? TABLE VALUE,151MD_10f85015b8,151MD_10f85015b8.pdf,330,331,Reserve Bank of India
+Q20,What timeline or monetary threshold appears in the compliance table? TABLE VALUE,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7.pdf,46,47,Reserve Bank of India
+Q21,What capital or provisioning percentage is prescribed in the schedule? TABLE VALUE,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7,MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7.pdf,46,47,Reserve Bank of India
+Q22,"In plain language, what must the lender tell a customer before signing the loan? PARAPHRASED",170MD_7352c4e121,170MD_7352c4e121.pdf,69,70,Reserve Bank of India
+Q23,"If a loan app partner is involved, who is responsible for compliance? PARAPHRASED",29MD8B47C911ECA14450AACBAEF6D7981EF8_5363500c09,29MD8B47C911ECA14450AACBAEF6D7981EF8_5363500c09.pdf,49,50,Reserve Bank of India
+Q24,What should a borrower do to complain about a digital loan provider? PARAPHRASED,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b,397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b.pdf,60,61,Reserve Bank of India
+Q25,Can the app partner hold the borrower's money before passing it to the lender? PARAPHRASED,154MD_85f5fe0a53,154MD_85f5fe0a53.pdf,33,34,Reserve Bank of India

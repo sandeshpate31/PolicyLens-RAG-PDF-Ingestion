@@ -1,0 +1,2998 @@
+
+==========================================================================================
+Q01 | Rank 1 | 154MD_85f5fe0a53.pdf | Candidate page 19
+Question: Which disclosures must a lender provide before a digital loan is executed?
+
+--- PDF PAGE 18 ---
+18 
+ 
+Chapter III - Digital Lending Guidelines 
+A. General Requirements for bank-LSP Arrangements 
+6. Due diligence requirements with respect to LSPs 
+(1) Digital lending by a bank involving a LSP, shall be carried out under a 
+contractual agreement between the bank and the LSP, which clearly defines 
+the respective roles, rights, and obligations of each party thereto. 
+(2) A bank shall conduct enhanced due diligence before they enter into an 
+agreement with a LSP for digital lending, taking into account LSP’s technical 
+capabilities, robustness of data privacy policies and storage systems, fairness 
+in conduct with borrowers, past records of conduct and ability to comply with 
+all applicable regulations and statutes. 
+(3) A bank shall carry out periodic review of the conduct of the LSP vis-à-vis the 
+terms of the contractual agreement and shall take appropriate action in the 
+event of any deviation therefrom. 
+(4) A bank shall lay down, as part of its policy, suitable monitoring mechanisms for 
+the loan portfolios originated with the support of LSPs.  
+(5) A bank shall impart necessary guidance to LSP acting as a recovery agent, to 
+discharge their duties responsibly and ensure that LSP complies with the 
+applicable instructions in Reserve Bank of India (Commercial Banks – 
+Responsible Business Conduct) Directions, 2025. 
+(6) A bank shall continue to conform to the extant guidelines on outsourcing as 
+detailed in Reserve Bank of India (Commercial Banks – Managing Risks in 
+Outsourcing) Directions, 2025 and shall ensure that the LSPs engaged by it 
+and the DLAs (either of the bank or of the LSPs engaged by the bank) comply 
+with these Directions.  
+(7) As an overarching principle, any outsourcing agreement entered into by a bank 
+with an LSP shall in no manner dilute or absolve the bank of its obligations 
+under any statutory or regulatory provision, and the bank shall remain fully 
+responsible and liable for all acts and omissions of the LSP. 
+7. Bank-LSP arrangements involving multiple lenders 
+In cases where an LSP has agreements with multiple lenders for digital lending, 
+each lender shall ensure the following:
+
+--- PDF PAGE 19 ---
+19 
+ 
+(1) An LSP shall provide a digital view of all the loan offers matching the borrower’s 
+request on the DLA which meets the requirement of the borrower. The name 
+of the unmatched lenders shall also be disclosed in the digital view. 
+(2) While the LSP may adopt any mechanism to match the request of borrowers 
+with the lender(s) to offer a loan, it shall follow a consistent approach for 
+similarly placed borrowers and products. The mechanism adopted by the LSP 
+and any subsequent changes to this mechanism shall be properly 
+documented. 
+(3) The digital view of loan offers from matching lenders shall include the name(s) 
+of the lender(s) extending the loan offer, amount and tenor of loan, APR, 
+monthly repayment obligation and penal charges (if applicable), in a way which 
+enables the borrower to make a fair comparison between various offers. A link 
+to the KFS shall also be provided in respect of each of the lender. 
+(4) The content displayed by the LSP shall be unbiased, objective and shall not 
+directly / indirectly promote or push a product of a particular lender, including 
+the use of dark patterns / deceptive patterns designed to mislead borrowers 
+into choosing a particular loan offer. However, ranking of loan offers based on 
+a publicly pre-disclosed metric for such ranking shall not be construed as 
+promoting a particular product. 
+Explanation: Dark patterns shall have the same meaning as defined under 
+section 2(e) of the ‘Guidelines for Prevention and Regulation of Dark Patterns, 
+2023’ dated November 30, 2023, issued by Central Consumer Protection 
+Authority, and as amended from time to time. 
+B. Conduct and Customer Protection Requirements 
+8. Assessing the borrower’s creditworthiness  
+(1) A bank shall obtain the necessary information relating to economic profile of 
+the borrower with a view to assessing the borrower’s creditworthiness before 
+extending any loan, including, at a minimum, age, occupation and income 
+details. The same shall be kept on record for audit purposes. 
+(2) A bank shall ensure that there is no automatic increase in credit limit unless an 
+explicit request is received, evaluated and kept on record from the borrower 
+for such increase.
+
+--- PDF PAGE 20 ---
+20 
+ 
+9. Disclosures to borrowers 
+(1) A bank shall provide a Key Fact Statement (KFS), as per instructions contained 
+in Reserve Bank of India (Commercial Banks - Responsible Business 
+Conduct), Directions, 2025. 
+(2) As regards penal charges, a bank shall be guided by Reserve Bank of India 
+(Commercial Banks - Responsible Business Conduct), Directions, 2025. 
+(3) A bank shall ensure that digitally signed documents (on the letter head of the 
+bank) viz., KFS, summary of loan product, sanction letter, terms and 
+conditions, account statements, privacy policies of the bank / LSP with respect 
+to storage and usage of borrowers’ data, etc. shall automatically flow to the 
+borrower on the registered and verified email / SMS upon execution of the loan 
+contract / transactions. 
+Explanation: Digitally signed documents shall be in compliance with the 
+provisions of the Information Technology Act, 2000, as amended from time to 
+time. 
+(4) The bank shall maintain a website of their own in public domain, which shall be 
+kept up to date, inter-alia, with the following details at a prominent single place 
+on the website for ease of accessibility: 
+(i) Details of all of its digital lending products and its DLAs. 
+(ii) Details of LSPs and the DLAs of the LSPs along with the details of the 
+activities for which they have been engaged for. 
+(iii) Particulars of bank’s customer care and internal grievance redressal 
+mechanism. 
+(iv) Link to the Reserve Bank’s Complaint Management System (CMS) and 
+Sachet Portal. 
+(v) Privacy policies and other details as required under extant guidelines of the 
+Reserve Bank. 
+(5) A bank shall ensure that DLAs / LSPs have links to the above website of the 
+bank. 
+(6) In case of a loan default, when a recovery agent is assigned for recovery or 
+there is a change in the recovery agent already assigned, the particulars of 
+such recovery agent authorised to approach the borrower for recovery shall be
+
+==========================================================================================
+Q01 | Rank 2 | 397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b.pdf | Candidate page 28
+Question: Which disclosures must a lender provide before a digital loan is executed?
+
+--- PDF PAGE 27 ---
+Reserve Bank of India (Commercial Banks - Capital Charge for Credit Risk – Standardised Approach) Directions, 2026 
+27 
+ 
+(iv) 
+LTV ratio: LTV ratio shall be computed as a percentage of ‘total loan 
+outstanding’ in the numerator and the ‘realisable value’ of the residential property 
+mortgaged to the bank in the denominator. For this purpose:  
+(a) 
+‘total loan outstanding’ shall include the funded outstanding and any undrawn 
+committed amount in the account (viz. “principal + accrued interest + other 
+charges pertaining to the loan”) gross of any provisions and other risk 
+mitigants, except for pledged deposit accounts with the lending bank that 
+meet all requirements for on-balance sheet netting and have been 
+unconditionally and irrevocably lien-marked for the sole purposes of 
+redemption of the mortgage loan. 
+Explanation: If a bank grants multiple loans secured by the same property and 
+they are sequential in ranking order (i.e. there is no intermediate lien from 
+another bank), the multiple loans should be considered as a single exposure 
+for risk-weighting purposes, and the amount of the loans should be added to 
+calculate the LTV. 
+(b) 
+Value of the property shall be reckoned at the value measured at origination 
+unless the value of the property has been revised downwards (as per the 
+bank’s policy on periodic valuation of the property). These downward 
+valuations need to be considered for LTV computation. If the value has been 
+adjusted downwards, a subsequent upwards adjustment can be made but 
+not to a higher value than the value at origination. The value of the property 
+should be adjusted if an extraordinary event occurs resulting in permanent 
+reduction of the property value. Modifications made to the property that 
+unequivocally increase its value could also be considered in the LTV. 
+Moreover, the value of the property must not depend materially on the 
+performance of the borrower.  
+(c) 
+Notwithstanding the requirements in Sl. No. iv(b) above, upward revision in 
+the value of property shall be permitted for the purpose of LTV after at least 
+five years from the date of start of the loan repayment or the date of 
+possession of the finished property by the borrower, whichever is later, based 
+on a fresh valuation obtained by the bank for the purpose of extending a new 
+or additional loan secured by the same property. Subsequent upward re-
+
+--- PDF PAGE 28 ---
+Reserve Bank of India (Commercial Banks - Capital Charge for Credit Risk – Standardised Approach) Directions, 2026 
+28 
+ 
+valuation of the property as a part of additional loan applications shall be 
+after at least five years from the date of any previous revaluation. 
+(2) 
+Qualifying conditions: Real estate exposure shall also meet the following 
+criteria:  
+(i) Legal enforceability: Bank’s claim on the mortgaged property must be legally 
+enforceable. The loan agreement and the legal process underpinning it must be 
+such that they provide for the bank to realise the value of the property within a 
+reasonable time frame. 
+(ii) Claims over the property: A single bank has an absolute claim or multiple banks 
+have first pari-passu claims over the property, subject to the condition that: (a) 
+there is an inter-creditor agreement or any other arrangements among the banks 
+detailing the sequence of claims of individual banks over the property, (b) each 
+bank’s loan should be fully secured by the current value of the property, either as 
+primary security or as collateral or both, and is within the permissible LTV limit, 
+failing which risk weights under Table 16 or 17, as applicable, shall apply. 
+(iii) Ability of the borrower to repay: Repayment capacity of the borrower shall 
+invariably be assessed irrespective of the value of the property and the borrower 
+must meet the requirements set according to paragraph 16(1)(i).  
+(iv) Prudent value of property: The property must be valued according to the criteria 
+in paragraphs 16(1)(ii) and 16(1)(iii) for determining the value in the LTV ratio. 
+Moreover, the valuation of the property must not depend on the credit worthiness 
+of the borrower.  
+(v) Required documentation: All the information required at loan origination and for 
+monitoring purposes must be properly documented, including information on the 
+ability of the borrower to repay and on the valuation of the property. 
+(3) Application of credit risk mitigation: A guarantee or financial collateral may 
+be recognised as a credit risk mitigant in relation to exposures secured by real 
+estate if it qualifies as eligible collateral under the credit risk mitigation framework 
+as detailed in Chapter V of these Directions. This may include mortgage guarantee if 
+it meets the operational requirements of the credit risk mitigation framework for a 
+guarantee. Banks may recognise these risk mitigants in calculating the exposure 
+amount; however, the LTV bucket and risk weight to be applied to the exposure 
+amount must be determined before the application of the appropriate credit risk
+
+--- PDF PAGE 29 ---
+Reserve Bank of India (Commercial Banks - Capital Charge for Credit Risk – Standardised Approach) Directions, 2026 
+29 
+ 
+mitigation technique. 
+Explanation: A bank’s use of mortgage guarantee should mirror the FSB Principles 
+for sound residential mortgage underwriting (April 2012). 
+(4) Categories of Real Estate Exposures 
+The real estate exposure asset class shall consist of: 
+(i) Housing Loans to Individuals 
+(ii) Commercial Real Estate – Acquisition, Development and Construction 
+Exposures - CRE(ADC) 
+(iii) Other Claims secured by Real Estate 
+ 
+(5) Housing Loans to Individuals 
+(i) Housing loans to individuals shall be for construction or acquisition of housing units 
+and shall consist of the following exposures: 
+(a) loans to individuals for purchase of a plot of land for construction of residential 
+property; 
+(b) loans to individuals secured by under-construction residential property on their 
+existing plot of land for completion of construction; 
+(c) loans to the individual members of registered associations or co-operative 
+housing societies for construction of residential houses for the members as per 
+the bye-laws of the society under the relevant Act; 
+(d) loans to individuals for purchase of under-construction dwelling units in: 
+projects registered with a relevant Real Estate Regulatory Authority (RERA) 
+under the Real Estate (Regulation and Development) Act 2016, or other 
+projects where registration with a RERA is not mandatory under the Act.  
+(e) loans to individuals for acquisition of ready-built dwelling units. 
+Provided that: 
+i. in above cases (a) to (c), the construction shall start within a year and shall finish in 
+maximum five years from the date of first disbursement as per the loan agreement 
+with the bank, and wherever applicable, bye-laws of the Society.  
+ii. In case of (d), the construction shall be completed as per the terms and conditions 
+of registration granted by the RERA in projects having mandatory registration with
+
+==========================================================================================
+Q01 | Rank 3 | 170MD_7352c4e121.pdf | Candidate page 69
+Question: Which disclosures must a lender provide before a digital loan is executed?
+
+--- PDF PAGE 68 ---
+68 
+ 
+C.2.2 Locker allotment 
+221. In order to facilitate customers making informed choices, a bank shall maintain a 
+branch-wise list of vacant lockers as well as a waitlist in Core Banking System (CBS) 
+or any other computerised system compliant with the cyber security framework issued 
+by Reserve Bank for the purpose of allotment of lockers and ensure transparency in 
+allotment of lockers. The bank shall acknowledge the receipt of all applications for 
+allotment of locker and provide a waitlist number to the customers, if the lockers are 
+not available for allotment. 
+C.2.3 Model locker agreement 
+222. A bank shall have an agreement for safe deposit lockers approved by its Board 
+or a Committee to which powers have been delegated by the Board20. For this 
+purpose, the bank may adopt the model locker agreement framed by IBA. This 
+agreement shall be in conformity with these revised instructions and the directions of 
+the Hon’ble Supreme Court in the matter of ‘Amitabha Dasgupta vs United Bank of 
+India’ (Judgment dated February 19, 2021 in CA No. 3966 of 2010). The bank shall 
+ensure that any unfair terms or conditions are not incorporated in its locker 
+agreements. Further, the terms of the contract shall not be more onerous than required 
+in ordinary course of business to safeguard the interests of the bank.  
+223. At the time of allotment of the locker to a customer, a bank shall enter into an 
+agreement with the customer to whom the locker facility is provided, on a paper duly 
+stamped. A copy of the locker agreement in duplicate signed by both the parties shall 
+be furnished to the locker-hirer to know her / his rights and responsibilities. Original 
+agreement shall be retained with the bank’s branch where the locker is situated. 
+224.There may be instances, where the agreement already executed by a bank with 
+its locker-hirer(s) is at variance with the IBA Model Agreement. In such cases, all the 
+provisions contained in this section, in particular paragraphs 256 to 258 on 
+Compensation Policy / Liability, shall continue to apply to them even if not explicitly 
+stated in the agreements already executed. Further, in such cases, the bank shall have 
+the option to execute fresh agreements or revise them through supplementary 
+agreements. The cost of stamp paper in such cases shall be borne by the bank. 
+ 
+20 Substituted with effect from October 1, 2026, consequent to Reserve Bank of India (Commercial 
+Banks – Governance) Amendment Directions, 2026 dated July 14, 2026
+
+--- PDF PAGE 69 ---
+69 
+ 
+225. Banks were advised to facilitate execution of the fresh / supplementary stamped 
+agreements with all their existing customers on or before December 31, 2023 by taking 
+measures such as arranging stamp papers, franking, electronic execution of 
+agreement, e-stamping, etc. and provide a copy of the executed agreement to the 
+customer.  
+C.2.4 Locker rent 
+226. A bank may face potential situations where the locker-hirer neither operates the 
+locker nor pays the rent. To ensure prompt payment of locker rent, the bank is allowed 
+to obtain a term deposit, at the time of allotment, which would cover three years’ rent 
+and the charges for breaking open the locker in case of such eventuality. The bank, 
+however, shall not insist on such term deposits from the existing locker holders or 
+those who have a satisfactory operative account. The packaging of allotment of locker 
+facility with placement of term deposits beyond what is specifically permitted above 
+shall be considered as a restrictive practice. 
+227. If locker rent is collected in advance, in the event of surrender of a locker by a 
+customer, the proportionate amount of advance rent collected shall be refunded to the 
+customer. 
+228. If there is any event such as merger / closure / shifting of branch warranting 
+physical relocation of the lockers, the bank shall give public notice in two newspapers 
+(including one local daily in vernacular language) in this regard and the customers 
+shall be intimated at least two months in advance along with options for them to 
+change or close the facility. In case of unplanned shifting due to natural calamities or 
+any other such emergency situation, the bank shall make efforts to intimate its 
+customers suitably at the earliest. 
+C.3 Infrastructure and security standards 
+C.3.1 Security of the strong room / vault 
+229. The bank shall take necessary steps to ensure that the area in which the locker 
+facility is housed is properly secured to prevent criminal break-ins. The risks of 
+accessibility of an allotted locker from any side without involvement of the locker-hirer 
+concerned may be assessed and kept on record. The bank shall have a single defined 
+point of entry and exit to the locker room / vault. The place where the lockers are 
+housed must be secure enough to protect against hazard of rainwater / flood water
+
+--- PDF PAGE 70 ---
+70 
+ 
+entering and damaging the lockers in contingent situations. The fire hazard risks of the 
+area shall also be assessed and minimised. The bank, as per its policy, shall conduct 
+necessary engineering / safety verification regularly to identify the risks and carry out 
+necessary rectification. 
+230. The area housing the lockers shall remain adequately guarded at all times. The 
+bank shall install an access control system, if required as per its risk assessment, 
+which would restrict any unauthorised entry and create digital record of access to the 
+locker room / vault with time log. As per its internal security policy, the bank may cover 
+the entry and exit of the strong room and the common areas of operation under CCTV 
+camera and preserve its recording for a period of not less than 180 days. In case any 
+customer has complained to the bank that her / his locker is opened without her / his 
+knowledge and authority, or any theft or security breach is noticed / observed, the 
+bank shall preserve the CCTV recording till the police investigation is completed and 
+the dispute is settled. 
+231. The security procedures shall be well documented and the staff concerned shall 
+be properly trained in the procedure. The internal auditors shall verify and report the 
+compliance to ensure that the procedures are strictly adhered to. 
+C.3.2 Locker standards 
+232. All new mechanical lockers to be installed by the bank shall conform to basic 
+standards / benchmarks for safety and security as prescribed by Bureau of Indian 
+Standards (BIS) or any other enhanced industry standards applicable in this regard. 
+233.In case the lockers are being operated through an electronic system, the bank 
+shall take reasonable steps to ensure that the system is protected against hacking or 
+any breach of security. The customers’ personal data, including their biometric data, 
+shall not be shared with third parties without their consent. Further, the bank shall 
+ensure that the electronically operated lockers are compliant with the cyber security 
+framework prescribed by the Reserve Bank. The system shall be capable of 
+maintaining unalterable log of locker activities. The bank shall comply with the relevant 
+statutory / regulatory instructions / requirements applicable for IT / data protection. 
+Further, the bank shall also devise an SOP for issue of new password in lieu of lost 
+password to customers in a safe and secure manner in case of electronically operated 
+lockers.
+
+==========================================================================================
+Q01 | Rank 4 | 166MD_aecb42e3e2.pdf | Candidate page 22
+Question: Which disclosures must a lender provide before a digital loan is executed?
+
+--- PDF PAGE 21 ---
+21 
+ 
+Chapter V - Preventive Measures and Role of Auditors 
+19. Preventive Measures 
+(1) 
+Credit appraisal 
+(i) 
+While carrying out the credit appraisal, a bank shall verify as to whether the 
+name of any of the directors of a company / guarantors / persons in charge of the 
+management of affairs of the entity appears in the list of large defaulters / LWD by 
+way of reference to DIN / PAN, etc. 
+(ii) 
+In case of any doubt arising on account of identical names, the bank shall use 
+independent sources for confirmation of the identity of directors rather than seeking 
+a declaration from the borrowing company. 
+(2) 
+Monitoring End Use of Funds 
+(i) 
+A bank shall closely monitor the end-use of funds and obtain certificates from 
+borrowers certifying that the funds have been utilised for the purpose for which 
+they were obtained. In case of the wrong certification by the borrowers, the bank 
+shall consider initiating appropriate legal proceedings, including criminal 
+proceedings wherever necessary, against the borrowers. 
+(ii) 
+The requirements and related appropriate measures in ensuring the end-use 
+of funds by a bank shall form a part of its loan policy document. An illustrative list 
+of measures for monitoring and ensuring end-use of funds by a bank are: 
+(a) Meaningful scrutiny of quarterly progress reports / operating statements / 
+balance sheets of the borrowers; 
+(b) Regular inspection of borrowers' assets charged to the bank as security; 
+(c) Periodic scrutiny of borrowers' books of accounts and the 'no-lien' accounts 
+maintained with other lenders; 
+(d) Periodic visits to the assisted units; 
+(e) System of periodic stock audit, in case of working capital finance; 
+(f) Periodic comprehensive management audit of the 'credit' function of the bank, 
+so as to identify the systemic weaknesses in their credit administration.
+
+--- PDF PAGE 22 ---
+22 
+ 
+(iii) 
+In cases of project financing, a bank should ensure end use of funds by, inter 
+alia, obtaining certification from the Chartered Accountants for the purpose. The 
+bank must, however, not just depend on the certificates issued by the Chartered 
+Accountants but also strengthen their credit risk management system and internal 
+controls to enhance the quality of their loan portfolio. Further, in all cases, 
+especially in the case of short-term corporate / clean loans, such an approach must 
+be supplemented by 'due diligence' on the part of the bank itself, and to the extent 
+possible, such loans must be limited only to those borrowers whose integrity and 
+reliability are above board. 
+20. Role of Statutory Auditors 
+(1) 
+In case any falsification of accounts on the part of the borrowers is observed 
+by a bank, and the auditors are found to be negligent or deficient in conducting the 
+audit, the bank shall consider lodging a formal complaint against the statutory auditors 
+of the borrowers with the National Financial Reporting Authority (NFRA) / Institute of 
+Chartered Accountants of India (ICAI) to enable them to examine and fix 
+accountability of the auditor. 
+(2) 
+Pending disciplinary action by NFRA / ICAI, the complaints shall be forwarded 
+to the Reserve Bank (Department of Supervision, Central Office) and Indian Banks' 
+Association (IBA). Before reporting to the Reserve Bank and IBA, a bank shall satisfy 
+itself of the involvement of concerned auditors and also provide them with an 
+opportunity of being heard. In this regard, the bank should follow normal procedures 
+and processes, which shall be suitably recorded. 
+(3) 
+Based on such information received from a bank, IBA shall, in turn, prepare a 
+caution list of such auditors for circulation among the lenders, who shall consider this 
+aspect before assigning any work to them. 
+(4) 
+With a view to monitoring the end-use of funds, if the bank desires a specific 
+certification from the borrowers' auditors regarding diversion / siphoning of funds by 
+the borrowers, the bank should award a separate mandate to the auditors for the 
+purpose. To facilitate such certification by the auditors, the bank shall ensure that 
+appropriate covenants in the loan agreements are incorporated to enable the award 
+of such a mandate by the bank to the auditor.
+
+--- PDF PAGE 23 ---
+23 
+ 
+(5) 
+In addition to the above and with a view to preventing diversion / siphoning of 
+funds by the borrowers, a bank is free to engage their own auditors for such specific 
+certification without relying on certification given by borrowers' auditor. 
+(6) 
+Depending upon the nature of the borrowers' acts underlying the wilful default 
+and the quality of evidence available with the bank in the normal course, a bank shall 
+consider commissioning a forensic audit of the affairs of the borrowers and their 
+books of accounts, in respect of accounts with an outstanding above a threshold fixed 
+by the board approved policy of the bank. 
+21. Role of third parties 
+(1) 
+As prescribed in the Reserve Bank of India (Commercial Banks – Fraud Risk 
+Management) Directions, 2026 (as updated from time to time), in case of wilful 
+defaults also there should be some accountability for the third parties engaged by a 
+bank, if they have played a vital role in credit sanction / disbursement and are found 
+negligent or deficient in their work or have facilitated the wilful default by the borrower. 
+(2) 
+A bank shall forward the details of these third parties to the Indian Banks' 
+Association (IBA) for records, regardless of the membership status of the bank with 
+the IBA. Based on such information, IBA shall, in turn, prepare caution lists of such 
+third parties and circulate to all the regulated entities of Reserve Bank who shall 
+consider this aspect before assigning any work to them. 
+(3) 
+Before reporting to IBA, a bank shall satisfy itself of the involvement of 
+concerned third parties and also provide them with an opportunity of being heard. In 
+this regard, a bank shall follow due process, which shall be suitably recorded.
+
+==========================================================================================
+Q01 | Rank 5 | 160MD_47a1eb77ca.pdf | Candidate page 21
+Question: Which disclosures must a lender provide before a digital loan is executed?
+
+--- PDF PAGE 20 ---
+20  
+  
+(1) the credit claims or receivables is not under the monitoring period as defined 
+in defined in the Reserve Bank of India (Commercial Banks – Resolution of 
+Stressed Assets) Directions, 2025;   
+(2) the obligor does not have a credit assessment by a credit rating agency or a 
+credit score indicating a significant risk of default; and  
+(3) the credit claim or receivable is not subject to a dispute between the obligor 
+and the originator.  
+44. The assessment of these conditions should be carried out by the originator no 
+earlier than 45 days prior to the date on which the securitisation comes into effect. 
+Additionally, at the time of this assessment, there should, to the best knowledge 
+of the originator, be no evidence indicating likely deterioration in the performance 
+status of the credit claim or receivable.  
+A.4 Consistency of underwriting  
+45. Underwriting standards should not be less stringent than those applied to credit 
+claims and receivables retained on the balance sheet. In all circumstances, all 
+credit claims or receivables must be originated in accordance with sound and 
+prudent underwriting criteria based on an assessment that the obligor has the 
+“ability and volition to make timely payments” on its obligations.  
+46. The originator of the securitisation is expected, where underlying credit claims or 
+receivables have been acquired from third parties, to review the underwriting 
+standards (i.e. to check their existence and assess their quality) of these third 
+parties and to ascertain that they have assessed the obligors’ “ability and volition 
+to make timely payments on obligations”.  
+A.5 Asset selection and transfer  
+47. While assets transferred to a securitisation will be subject to defined criteria as 
+approved by the Board of the originator, the performance of the securitisation 
+should not rely upon the ongoing selection of assets through active management 
+on a discretionary basis of the securitisation’s underlying portfolio.  
+Explanation: As long as they are not actively selected or otherwise cherry-picked 
+on a discretionary basis, the addition of credit claims or receivables during the
+
+--- PDF PAGE 21 ---
+21  
+  
+replenishment periods or their substitution or repurchasing due to the breach of 
+representations and warranties do not represent active portfolio management.  
+48. Credit claims or receivables transferred to a securitisation should satisfy clearly 
+defined eligibility criteria. Credit claims or receivables transferred to a 
+securitisation after the date on which securitisation becomes effective may not 
+be actively selected, actively managed or otherwise cherrypicked on a 
+discretionary basis.  
+49. The securitisation should be such that the underlying credit claims or receivables:  
+(1) are enforceable against the obligor and their enforceability is included in the 
+representations and warranties of the originator;  
+(2) are beyond the reach of the seller, its creditors or liquidators and are not subject 
+to material recharacterisation or clawback risks;  
+(3) are not effected through credit default swaps, derivatives or guarantees, but by 
+a transfer of the credit claims or the receivables to the securitisation;  
+(4) demonstrate effective recourse to the ultimate obligation for the underlying 
+credit claims or receivables and are not a securitisation of other securitisations; 
+and  
+(5) for regulatory capital purposes, an independent third-party legal opinion must 
+support the claim that the transfer of assets under the applicable laws comply 
+with the above sub-paragraphs.  
+50. The originator should provide representations and warranties that the credit 
+claims or receivables being transferred to the SPE are not subject to any 
+condition or encumbrance that can be foreseen to adversely affect enforceability 
+in respect of collections due.  
+51. To assist investors in conducting appropriate due diligence prior to investing in a 
+new offering, sufficient loan-level data in accordance with applicable laws or, in 
+the case of granular pools, summary stratification data on the relevant risk 
+characteristics of the underlying pool should be available to potential investors 
+before pricing of a securitisation.
+
+--- PDF PAGE 22 ---
+22  
+  
+A.6 Initial and ongoing data  
+52. To assist investors in conducting appropriate and ongoing monitoring of their 
+investments’ performance and so that investors that wish to purchase a 
+securitisation in the secondary market have sufficient information to conduct 
+appropriate due diligence, timely loan-level data in accordance with applicable 
+laws or granular pool stratification data on the risk characteristics of the 
+underlying pool and standardised investor reports should be readily available to 
+current and potential investors at least quarterly throughout the life of the 
+securitisation. Cut-off dates of the loan-level or granular pool stratification data 
+should be aligned with those used for investor reporting.  
+53. To provide a level of assurance that the reporting of the underlying credit claims 
+or receivables is accurate and that the underlying credit claims or receivables 
+meet the eligibility requirements, the initial portfolio should be reviewed for 
+conformity with the eligibility requirements by an appropriate legally accountable 
+and independent third party.  
+Explanation: The review should confirm that the credit claims or receivables 
+transferred to the SPE meet the portfolio eligibility requirements. The review 
+could, for example, be undertaken on a representative sample of the initial 
+portfolio, with the application of a minimum confidence level. The verification 
+report need not be provided but its results, including any material exceptions, 
+should be disclosed in the initial offering documentation.  
+A.7 Redemption cash flows  
+54. To help ensure that the underlying credit claims or receivables do not need to be 
+refinanced over a short period of time, there should not be a reliance on the sale 
+or refinancing of the underlying credit claims or receivables in order to repay the 
+liabilities of the SPE, unless the underlying pool of credit claims or receivables is 
+sufficiently granular and has sufficiently distributed repayment profiles. Rights to 
+receive income from the assets specified to support redemption payments should 
+be considered as eligible credit claims or receivables in this regard.  
+A.8 Currency and interest rate asset and liability mismatches  
+55. To reduce the payment risk arising from the different interest rate and currency 
+profiles of assets and liabilities and to improve investors’ ability to model cash
+
+==========================================================================================
+Q02 | Rank 1 | 170MD_7352c4e121.pdf | Candidate page 160
+Question: What information must be included in the Key Facts Statement for a loan?
+
+--- PDF PAGE 159 ---
+159 
+ 
+mentioned articles of the deceased from the safe deposit locker/ sealed boxes in safe 
+custody. 
+ 
+Signed and delivered by the above named on this ___________ day of ________ two 
+thousand ___________. 
+SIGNED AND DELIVERED by the above named  
+(1)____________________________________  
+(2)____________________________________  
+(Claimant(s))
+
+--- PDF PAGE 160 ---
+160 
+ 
+Annex XIII– Format of Key Facts Statement (KFS) 
+ 
+Part 1 (Interest rate and fees/charges) 
+ 
+1 
+Loan proposal/ account 
+No. 
+ 
+Type of Loan 
+ 
+2 
+Sanctioned Loan amount (in Rupees)  
+3 
+Disbursal schedule  
+(i) Disbursement in stages or 100% 
+upfront. 
+(ii) If it is stage wise, mention the clause of 
+loan agreement having relevant details 
+ 
+4 
+Loan term (year/months/days) 
+ 
+5 
+Instalment details 
+Type of instalments 
+Number of EPIs 
+EPI (₹) 
+ Commencement of 
+repayment, post sanction 
+ 
+ 
+ 
+ 
+6 
+Interest rate (%) and type (fixed or floating or hybrid)   
+7 
+Additional Information in case of Floating rate of interest 
+Referenc
+e 
+Benchm
+ark  
+Benchm
+ark 
+rate 
+(%) (B) 
+Spread 
+(%) 
+(S) 
+Final rate 
+(%) 
+R = (B) + 
+(S) 
+Reset 
+periodicity* 
+(Months) 
+Impact of change in 
+the reference 
+benchmark  
+(for 25 bps change in 
+‘R’, change in:) 
+B 
+S 
+ EPI (₹) 
+No. of 
+EPIs 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+8 
+Fee/ Charges (REs may disclose the amount net of any taxes such as GST) 
+ 
+Payable to the bank (A) 
+Payable to a third party 
+through the bank (B) 
+ 
+ 
+One-time/ 
+Recurring 
+Amount (in 
+₹) or 
+Percentage 
+(%) as 
+applicable 
+(Mention 
+frequency, 
+where 
+recurring) 
+One-
+time/Recu
+rring  
+Amount (in 
+₹) or 
+Percentage 
+(%) as 
+applicable 
+(Mention 
+frequency, 
+where 
+recurring) 
+(i) 
+Processing fees  
+ 
+ 
+ 
+ 
+(ii) 
+Insurance charges  
+ 
+ 
+ 
+ 
+(iii) 
+Valuation fees  
+ 
+ 
+ 
+ 
+(iv) 
+Any other (please 
+specify)
+
+--- PDF PAGE 161 ---
+161 
+ 
+9 
+Annual Percentage Rate (APR) (%) 
+(Please refer to the illustration in 
+paragraph 
+348(3)(i) 
+of 
+these 
+directions)  
+ 
+10 
+Details of Contingent Charges (in ₹ or %, as applicable) 
+(i) 
+Penal charges, if any, in case of delayed payment 
+ 
+(ii) 
+Other penal charges, if any 
+ 
+(iii) 
+Foreclosure charges, if applicable 
+ 
+(iv) 
+Charges for switching of loans from floating to fixed rate and vice versa  
+(v) 
+Any other charges (please specify) 
+ 
+*Fixed reset, other than on account of changes in credit profile 
+ 
+Part 2 (Other qualitative information) 
+1 
+Clause of Loan agreement relating to 
+engagement of recovery agents 
+ 
+2 
+Clause of Loan agreement which details 
+grievance redressal mechanism 
+ 
+3 
+Phone number and email id of the nodal 
+grievance redressal officer 
+(A bank may furnish generic email id, provided a 
+response is made within 1 working day) 
+ 
+4 
+Whether the loan is, or in future, subject to 
+transfer to other REs or securitisation (Yes/ 
+No) 
+ 
+5 
+In case of lending under collaborative lending arrangements (e.g., co-lending/ 
+outsourcing), following additional details may be furnished: 
+Name of the originating RE, 
+along 
+with 
+its 
+funding 
+proportion 
+Name of the partner RE along with its 
+proportion of funding  
+Blended rate of interest 
+ 
+ 
+ 
+6 
+In case of digital loans, following specific disclosures may be furnished: 
+(i) Cooling off/look-up period, in terms of the 
+bank’s approved policy, during which borrower 
+shall 
+not 
+be 
+charged 
+any 
+penalty 
+on 
+prepayment of loan 
+ 
+(ii) Details of LSP acting as recovery agent and 
+authorized to approach the borrower
+
+==========================================================================================
+Q02 | Rank 2 | 170MD_7352c4e121.pdf | Candidate page 7
+Question: What information must be included in the Key Facts Statement for a loan?
+
+--- PDF PAGE 6 ---
+6 
+ 
+(l) Dividend on shares / Interest on debentures or any other investment 
+proceeds 
+(m) Direct Benefit Transfer (DBT) credits 
+(n) Refunds such as related to e-commerce payments, Income Tax Returns, 
+etc. 
+(o) National Electronic Toll Collection (NETC) debits 
+(10a) 
+1Digital Payment Transaction shall have the same meaning as 
+“Electronic Funds Transfer” defined in Section 2(c) of the Payment and 
+Settlement Systems Act, 2007. 
+(11) Equated Periodic Instalment (EPI) is an equated or fixed amount of 
+repayment, consisting of both the principal and interest component, to be paid 
+by a borrower towards repayment of a loan at periodic intervals for a fixed 
+number of such intervals; and which result in complete amortisation of the loan. 
+EPIs at monthly intervals are called Equated Monthly Instalments (EMIs). 
+(12) Equivalent e-document shall have the same meaning as defined in the 
+Reserve Bank of India (Commercial Banks – Know Your Customer) Directions, 
+2025. 
+(13) Eligible collateral shall have the same meaning as defined in the Reserve 
+Bank of India (Commercial Banks – Credit Facilities) Directions, 2025.  
+(14) Jewellery shall have the same meaning as defined in the Reserve Bank of 
+India (Commercial Banks – Credit Facilities) Directions, 2025. 
+(15) Financial transaction means a monetary transaction in the savings / 
+current account of the customer with the bank either by way of a credit or debit 
+transaction. 
+(16) Inoperative Account means a savings / current account where there are 
+no ‘customer induced transactions’ for a period of over two years. 
+(17) Key Facts of a loan agreement between a commercial bank / a group of 
+regulated entities and a borrower are legally significant and deterministic facts 
+ 
+1 Inserted with effect from April 1, 2026 vide Reserve Bank of India (Commercial Banks - Responsible 
+Business Conduct) Amendment Directions, 2025 dated December 4, 2025
+
+--- PDF PAGE 7 ---
+7 
+ 
+that satisfy basic information required to assist the borrower in taking an 
+informed financial decision. 
+(18) Key Facts Statement (KFS) means a statement of key facts of a loan 
+agreement, in simple and easier to understand language, provided to the 
+borrower in a standardised format. 
+(19) Loan to Value (LTV) ratio shall have the same meaning as defined in the 
+Reserve Bank of India (Commercial Banks – Credit Facilities) Directions, 2025. 
+(20) Microfinance loan shall have the same meaning as defined in the Reserve 
+Bank of India (Commercial Banks – Credit Facilities) Directions, 2025. 
+(21) Non-financial transaction means an enquiry or request for any product / 
+service initiated by the account holder through any ATM or internet banking or 
+mobile banking application of the bank or through Third Party Application 
+Providers, which requires two-factor authentication (2FA) and leaves a trail for 
+audit purposes or successful log-in to the internet banking/ mobile banking 
+application. Illustratively, this includes transactions such as change in 
+transaction limit, request for issue of cheque book / credit card / debit card, 
+change in nomination facility, balance enquiry, etc. 
+(22) Officially Valid Document shall have the same meaning as defined in the 
+Reserve Bank of India (Commercial Banks – Know Your Customer) Directions, 
+2025.  
+(23) Ornaments shall have the same meaning as defined in the Reserve Bank 
+of India (Commercial Banks – Credit Facilities) Directions, 2025. 
+(24) Personal Loans, as referred in paragraphs under Sections C and F of 
+Chapter VIII, shall have the same meaning as defined in XBRL Returns – 
+Harmonization of Banking Statistics dated January 04, 2018, as amended from 
+time to time. 
+(25) Savings Deposits shall have the same meaning as defined in the Reserve 
+Bank of India (Commercial Banks – Interest Rate on Deposits) Directions, 2025. 
+(26) Term Deposits shall have the same meaning as defined in the Reserve 
+Bank of India (Commercial Banks – Interest Rate on Deposits) Directions, 2025.
+
+--- PDF PAGE 8 ---
+8 
+ 
+(27) Unclaimed Deposit shall mean the credit balance in any deposit account 
+maintained with banks, which has not been operated upon for ten years or more, 
+or any amount remaining unclaimed for ten years or more as mentioned in 
+paragraph 3(iii) of the “Depositor Education and Awareness (DEA) Fund 
+Scheme, 2014”. 
+(28) Unclaimed Deposit Reference Number (UDRN) shall mean a unique 
+number generated through Core Banking Solution (CBS) and assigned to each 
+unclaimed account / deposit transferred to DEA Fund of Reserve Bank. The 
+number shall be such that the account holder or the bank branch where account 
+is maintained, cannot be identified by any third party.
+
+==========================================================================================
+Q02 | Rank 3 | 159MD_1231dda2de.pdf | Candidate page 31
+Question: What information must be included in the Key Facts Statement for a loan?
+
+--- PDF PAGE 30 ---
+30  
+  
+ 
+PART B: CO-LENDING ARRANGEMENTS (CLAs) 
+Chapter I - Scope and Definitions 
+96. 
+ The instructions of this Part shall be applicable to Co-Lending Arrangements 
+(CLAs) entered into by Commercial Banks with the following set of regulated entities 
+(REs): 
+(1) Other Commercial Banks (excluding Small Finance Banks, Local Area Banks, and 
+Regional Rural Banks); 
+(2) All-India Financial Institutions; and, 
+(3) Non-Banking Financial Companies (including Housing Finance Companies). 
+97. 
+Digital lending arrangements shall continue to be governed by Reserve Bank 
+of India (Commercial Banks – Credit Facilities) Directions, 2025 as amended from time 
+to time. 
+Provided that, any digital lending arrangement involving co-lending by the REs shall, 
+without derogation to Reserve Bank of India (Commercial Banks – Credit Facilities) 
+Directions, 2025, be guided by the provisions of these Directions. 
+98. 
+The instructions of this part shall not apply to loans sanctioned under multiple 
+banking, consortium lending, or syndication. 
+99. 
+Save as otherwise permitted in terms of these Directions, no bank shall enter 
+into any CLA which is not compliant with these Directions. 
+100. Definitions: For the purpose of these Directions, CLA refers to an 
+arrangement, formalised through an ex-ante agreement, between a RE which is 
+originating the loans (‘originating RE’) and another RE which is co-lending (‘partner 
+RE’), to jointly fund a portfolio of loans, comprising of either secured or unsecured 
+loans, in a pre-agreed proportion, involving revenue and risk sharing.
+
+--- PDF PAGE 31 ---
+31  
+  
+Chapter II - Prudential Norms 
+A. 
+General Conditions 
+101. Banks under a CLA shall be required to retain a minimum 10 per cent share of 
+the individual loans in its books. 
+102. The credit policy of banks shall suitably incorporate provisions relating to CLAs, 
+including the internal limit for the proportion of their lending portfolio under CLAs; target 
+borrower segments; due diligence of the partner entities; customer service and 
+grievance redressal mechanism. 
+103. The agreement to be entered between the CLA partners shall include detailed 
+terms and conditions of the arrangement; the criteria for selection of borrowers; 
+specific product lines and areas of operation; fees payable for lending services, if any; 
+provisions related to segregation of responsibilities; time-frame for exchanging critical 
+information; customer interface and customer protection issues and grievance 
+redressal mechanism. 
+Explanation: Lending service shall refer to the set of activities related to lending such 
+as customer acquisition, underwriting, pricing, servicing, monitoring, and recovery of 
+specific loan or loan portfolio, etc. performed by the REs or their agents (in conformity 
+with extant outsourcing guidelines issued by the Reserve Bank). 
+104. The loan agreement signed with the borrower shall make an upfront disclosure 
+regarding the segregation of the roles and responsibilities (such as sourcing, and 
+servicing) of concerned REs, including clear identification of the entity being the single 
+point of interface with the customer. Any subsequent change in customer interface 
+shall only be done after prior intimation to the borrower. The loan-agreement shall also 
+appropriately disclose suitable provisions related to customer protection, and 
+grievance redressal mechanism. 
+105. All required details of CLA shall be disclosed appropriately to the concerned 
+borrower as laid down on ‘Key Facts Statement (KFS) for Loans & Advances’ under 
+Reserve Bank of India (Commercial Banks – Responsible Business Conduct) 
+Directions, 2025. 
+106. Banks engaging in the CLA for loans eligible to be classified under priority 
+sector lending in terms of Master Directions - Reserve Bank of India (Priority Sector
+
+--- PDF PAGE 32 ---
+32  
+  
+Lending – Targets and Classification) Directions, 2025 (as amended from time to time), 
+can claim priority sector status in respect of their share of credit under CLA. 
+B. 
+Interest Rate and Other Fees/ Charges 
+107. The interest rate and any other fees / charges on the underlying loans charged 
+to the borrower shall be based on the contractual agreement, subject to the regulatory 
+norms applicable to the REs. Specifically, the final interest rate charged to the 
+borrower shall be the blended interest rate which is calculated as an average rate of 
+interest derived from the interest rates charged by respective REs, as per their internal 
+lending policies and risk profile of the same or similar borrower, weighted by the 
+proportionate funding share of concerned REs under CLA. 
+108. Any change in rates by respective REs under CLA will be made as per their 
+credit policy and extant regulatory norms, and the same shall be reflected in the 
+updated blended rate and communicated to the borrower. 
+109. Any fees / charges payable by the borrower in addition to the blended interest 
+rate shall be incorporated in computation of annual percentage rate (APR) and 
+disclosed appropriately in the KFS as prescribed in the paragraph 105 of these 
+Directions. 
+110. As part of the credit policy, the bank shall lay down the objective criteria for fees/ 
+charges payable for lending services, depending upon relevant factors such as the 
+nature of service provided, quantum of loan, etc. Such fees/ charges shall not involve, 
+directly or indirectly, any element of credit enhancement/ default loss guarantee unless 
+permitted otherwise. 
+Explanation  
+(1) Credit enhancement shall have the same meaning as defined in Part A of this 
+Direction.  
+(2) Default loss guarantee is a contractual arrangement, called by whatever name, 
+between the originating RE and partner RE, under which the former guarantees to 
+compensate the latter, for loss due to default up to a certain percentage of the loan 
+portfolio of the RE, specified upfront. Any other implicit guarantee of similar nature 
+linked to the performance of the loan portfolio of the RE and specified upfront, shall 
+also be covered under the definition of DLG
+
+==========================================================================================
+Q02 | Rank 4 | 170MD_7352c4e121.pdf | Candidate page 96
+Question: What information must be included in the Key Facts Statement for a loan?
+
+--- PDF PAGE 95 ---
+95 
+ 
+342. The bank shall not discriminate on grounds of sex, caste and religion in the matter 
+of lending. However, this does not preclude the bank from participating in credit-linked 
+schemes framed for weaker sections of the society. 
+343. In the matter of recovery of loans, the bank shall not resort to undue harassment, 
+viz., persistently bothering the borrower(s) at odd hours, use of muscle power for 
+recovery of loans, etc. 
+344. In case of receipt of request for transfer of borrowal account, either from the 
+borrower or from a bank / financial institution, which proposes to take-over the account, 
+the consent or otherwise, i.e., objection of the lending bank, if any, shall be conveyed 
+within 21 days from the date of receipt of request. 
+345. Fair Practices Code, based on the instructions outlined in this section, shall be 
+put in place in respect of all lending activities. The bank shall have the freedom of 
+drafting the Fair Practices Code, enhancing the scope of the instructions but in no way 
+sacrificing the spirit underlying the above instructions. For this purpose, the Board of 
+the bank or a Committee to which powers have been delegated by the Board27, shall 
+lay down a clear policy. 
+346. The Board or a Committee to which powers have been delegated by the Board28 
+shall also lay down an appropriate grievance redressal mechanism within the 
+organisation to resolve disputes arising in this regard. Such a mechanism shall ensure 
+that all disputes arising out of the decisions of the bank’s functionaries are heard and 
+disposed of at least at the next higher level. The Board or a Committee to which 
+powers have been delegated by the Board29 shall also provide for periodical review of 
+the compliance of the Fair Practices Code and the functioning of the grievance 
+redressal mechanism at various levels of controlling offices. A consolidated report of 
+such reviews shall be submitted to the Board at regular intervals, as shall be 
+prescribed by it. 
+347. The adoption of the Code, printing of necessary loan application forms and 
+circulation thereof among the branches and controlling offices shall also be duly 
+ 
+27 Substituted with effect from October 1, 2026, consequent to Reserve Bank of India (Commercial 
+Banks – Governance) Amendment Directions, 2026 dated July 14, 2026 
+28 Substituted with effect from October 1, 2026, consequent to Reserve Bank of India (Commercial 
+Banks – Governance) Amendment Directions, 2026 dated July 14, 2026 
+29 Substituted with effect from October 1, 2026, consequent to Reserve Bank of India (Commercial 
+Banks – Governance) Amendment Directions, 2026 dated July 14, 2026
+
+--- PDF PAGE 96 ---
+96 
+ 
+completed. The Fair Practices Code, which shall be adopted by the bank, shall also 
+be put on its website and given wide publicity. A copy shall also be forwarded to the 
+Reserve Bank. 
+B. Key Facts Statement (KFS) for Loans and Advances 
+348. The following instructions shall be applicable in all new retail and MSME term 
+loans sanctioned on or after October 1, 2024, including fresh loans to existing 
+customers, by a bank. Credit card receivables are exempted from the provisions given 
+below: 
+(1)The bank shall provide a KFS to all prospective borrowers to help them take an 
+informed view before executing the loan contract, as per the standardised format 
+given in the Annex XIII. The KFS shall be written in a language understood by such 
+borrowers. Contents of KFS shall be explained to the borrower and an 
+acknowledgement shall be obtained that they have understood the same. 
+(2)The KFS shall be provided with a unique proposal number and shall have a 
+validity period of at least three working days for loans having tenor of seven days 
+or more, and a validity period of one working day for loans having tenor of less than 
+seven days.  
+Explanation: Validity period refers to the period available to the borrower, after being 
+provided the KFS by the bank, to agree to the terms of the loan. The bank shall be 
+bound by the terms of the loan indicated in the KFS, if agreed to by the borrower 
+during the validity period. 
+(3)The KFS shall also include a computation sheet of Annual Percentage Rate 
+(APR), and the amortisation schedule of the loan over the loan tenor. APR will 
+include all charges which are levied by the bank. Illustrative examples of calculation 
+of APR and disclosure of repayment schedule for a hypothetical loan are given 
+below:  
+(i) Illustration for computation of APR for Retail and MSME loans 
+Sr. 
+No. 
+Parameter 
+Details 
+1 
+Sanctioned Loan amount (in Rupees) (Sl no. 2 of the 
+KFS template – Part 1 of Annex XIII) 
+20,000
+
+--- PDF PAGE 97 ---
+97 
+ 
+2 
+Loan Term (in years / months / days) (Sl No.4 of the KFS 
+template – Part 1 of Annex XIII) 
+ 
+a) 
+No. of instalments for payment of principal, in case of 
+non-equated periodic loans 
+- 
+b) 
+Type of EPI  
+Amount of each EPI (in Rupees) and  
+nos. of EPIs (e.g., no. of EMIs in case of monthly 
+instalments) 
+(Sl No. 5 of the KFS template – Part 1 of Annex XIII) 
+Monthly 
+970 
+24 
+c) 
+No. of instalments for payment of capitalised interest, if 
+any 
+- 
+d) 
+Commencement of repayments, post sanction (Sl No. 5 
+of the KFS template – Part 1 of Annex XIII) 
+30 days 
+3 
+Interest rate type (fixed or floating or hybrid) (Sl No. 6 of 
+the KFS template – Part 1 of Annex XIII) 
+Fixed 
+4 
+Rate of Interest (Sl No. 6 of the KFS template – Part 1 of 
+Annex XIII) 
+15% 
+5 
+Total Interest Amount to be charged during the entire 
+tenor of the loan as per the rate prevailing on sanction 
+date (in Rupees) 
+3,274 
+6 
+Fee/ Charges payable (in Rupees)  
+Note: Where such charges cannot be determined prior to 
+sanction, the bank may indicate an upper ceiling 
+400 
+A 
+Payable to the bank (Sl No.8A of the KFS template - Part 
+1 of Annex XIII) 
+240 
+B 
+Payable to third-party routed through the bank (Sl No.8B 
+of the KFS template – Part 1 of Annex XIII) 
+160 
+7 
+Net disbursed amount (1-6) (in Rupees) 
+19,600 
+8 
+Total amount to be paid by the borrower (sum of 1 and 
+5) (in Rupees) 
+23,274* 
+9 
+Annual Percentage Rate- Effective annualized interest 
+rate (in percentage) (Sl No.9 of the KFS template - Part 
+1 of Annex XIII) 
+Note: Computed on net disbursed amount using IRR 
+approach and reducing balance method 
+17.07%
+
+==========================================================================================
+Q02 | Rank 5 | 170MD_7352c4e121.pdf | Candidate page 57
+Question: What information must be included in the Key Facts Statement for a loan?
+
+--- PDF PAGE 56 ---
+56 
+ 
+remittance (draft number), cheque collection charge 
+(number), issuance of cheque book, SMS alerts, 
+ATM fees, additional cash withdrawals, etc. 
+e. Reversal of wrong credits (i) Date of the original credit entry reversed 
+(ii) Reasons for reversal, in brief 
+f. Recovery of instalments of 
+a loan/ interest on loan 
+(i) Loan account number 
+(ii) Name of the Loan account holder 
+g. Creation of term deposit/ 
+recurring deposit 
+(i) Term Deposit / Recurring Deposit Account / 
+Receipt number 
+(ii) Name of the Term Deposit / Recurring Deposit 
+Account holder 
+h. Transactions at POS 
+(i) Transaction date, time and identification number 
+(ii) Location of the POS 
+i. Any other 
+(i) Provide adequate details on the same lines as 
+mentioned above. 
+Note: In case of a single debit in account with multiple credits, the payee name / 
+account number/ branch / bank shall not be recorded. However, the fact of “multiple 
+payees” will be indicated. 
+Table 5 - Illustrative credit entries in passbook / statement of account 
+II. Credit Entries 
+a. Cash deposit 
+(i) Indicate that it is a “cash deposit” 
+(ii) Name of the depositor – self / third party 
+b. Receipt from third parties (i) Name of the remitter / transferor 
+(ii) Mode – Transfer, inter-branch, RTGS/ NEFT, 
+cash, etc. 
+(iii) Name of the transferor bank, if the payment is 
+received through inter-branch transaction, RTGS / 
+NEFT 
+c. Proceeds of clearing / 
+collection / draft etc. paid 
+(i) Name of the draft issuing bank 
+(ii) Date and number of the cheque/ draft 
+d. Reversal of wrong debits 
+(including charges) 
+(i) Date of the original debit entry reversed 
+(ii) Reasons for reversal, in brief
+
+--- PDF PAGE 57 ---
+57 
+ 
+e. Interest on deposits 
+(i) Mention if it is interest paid on the Savings Account 
+/ Term Deposit 
+(ii) Mention the respective Term Deposit Account / 
+Receipt Number if it is interest paid on Fixed 
+Deposit(s) 
+f. Maturity proceeds of term 
+deposit/ recurring deposit 
+(i) Name of the Term Deposit / Recurring Deposit 
+holder 
+(ii) Term Deposit / Recurring Deposit account / receipt 
+number 
+(iii) Date of maturity 
+g. Loan proceeds 
+(i) Loan account number 
+h. Any other 
+(i) Provide adequate details 
+168. A bank shall also incorporate information about ‘deposit insurance cover’ along 
+with the limit of coverage, subject to change from time to time, upfront in the 
+passbooks. 
+A.2.4 Updating passbooks 
+169.Customers shall be made conscious of the need on their part to get the passbooks 
+updated regularly and employees shall be exhorted to attach importance to this area. 
+A printed slip requesting the depositors to tender their passbooks periodically shall be 
+given, especially in cases where a passbook is tendered for posting after a long 
+interval of time or after very large number of transactions.  
+170. Paper tokens indicating the date of receipt of the passbook and also the date 
+when it is to be collected shall be issued, in cases where the passbooks are held back 
+for updation. 
+A.2.5 Maintenance of savings bank passbooks: precautions 
+171. A bank shall exercise the following precautions to obviate fraudulent withdrawals 
+from the relative accounts due to negligence in taking adequate care of the custody of 
+savings bank passbooks:  
+(1) Branches shall accept the passbooks and return them against tokens. 
+(2) Passbooks retained at the branches overnight shall be held under lock and key 
+in the custody of named responsible officials. 
+A.2.6 Providing monthly statement of accounts
+
+--- PDF PAGE 58 ---
+58 
+ 
+172. A bank shall ensure adherence to monthly periodicity while sending statement of 
+accounts. Further, the bank shall advise its branch inspecting officers to carry out 
+sample check at the time of internal inspection of branches to verify whether the 
+statements are being dispatched in time. 
+A.3 Term deposit account 
+173. A bank shall adhere to the following instructions relating to operations in term 
+deposit accounts: 
+(1) A bank shall issue a term deposit receipt indicating therein full details, such as, 
+date of issue, period of deposit, due date, applicable rate of interest, etc. 
+(2) Term deposits shall be freely transferable from one office of the bank to another. 
+(3) Change in interest rate on deposits shall be made known to customers as well 
+as bank branches expeditiously. 
+A.3.1 Addition or deletion of the name/s of joint account holders 
+174. A bank may, at the request of all the joint account holders, allow the addition or 
+deletion of name(s) of joint account holder(s) if the circumstances so warrant or allow 
+an individual depositor to add the name of another person as a joint account holder. 
+However, in no case shall the amount or duration of the original term deposit undergo 
+a change in any manner. 
+175. A bank may, at its discretion, and at the request of all the joint account holders 
+of a term deposit receipt, allow the splitting up of the joint deposit, in the name of each 
+of the joint account holders only, provided that the period and the aggregate amount 
+of the deposit do not undergo any change. 
+A.3.2 Disposal of term deposits 
+176. Advance instructions from depositors for disposal of deposits on maturity shall 
+be obtained in the application form itself. Wherever such instructions are not obtained, 
+the bank shall ensure to send intimation of impending due date of maturity well in 
+advance to its depositors as a rule in order to extend better customer service. 
+A.3.3 Renewal of overdue term deposits 
+177.All aspects concerning renewal of overdue term deposits shall be laid down in a 
+transparent policy. The policy shall be non-discretionary and non-discriminatory. The
+
+==========================================================================================
+Q03 | Rank 1 | MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7.pdf | Candidate page 59
+Question: What process applies to disbursing a digital loan to a borrower?
+
+--- PDF PAGE 58 ---
+Reserve Bank of India (Commercial Banks-Asset Classification, Provisioning and Income Recognition) Directions, 2026 
+58 
+ 
+(Vaibhav Chaturvedi) 
+Chief General Manager
+
+--- PDF PAGE 59 ---
+Reserve Bank of India (Commercial Banks-Asset Classification, Provisioning and Income Recognition) Directions, 2026 
+59 
+ 
+Annex 1 
+Illustrative list of information that may be relevant  
+in assessing significant changes in credit risk (SICR) 
+(1) significant changes in internal pricing factors of credit risk as a result of a 
+change in credit risk since inception, including, but not limited to, the credit 
+spread that would result if a particular financial instrument or similar financial 
+instrument with the same terms and the same counterparty were newly 
+originated or issued at the reporting date.  
+(2) other changes in the rates or terms of an existing financial instrument that would 
+be significantly different if the instrument was newly originated or issued at the 
+reporting date (such as more stringent covenants, increased amounts of 
+collateral or guarantees, lower loan-to-value (LTV) ratio, or higher income 
+coverage) because of changes in the credit risk of the financial instrument since 
+initial recognition. 
+(3) significant changes in external market indicators of credit risk for a particular 
+financial instrument or similar financial instruments with the same expected life. 
+Changes in market indicators of credit risk include, but are not limited to:  
+(i) the credit spread; 
+(ii) the credit default swap prices for the borrower; 
+(iii) the length of time or the extent to which the fair value of a financial 
+asset has been less than its amortised cost; and  
+(iv) other market information related to the borrower, such as changes in 
+the price of a borrower’s debt and equity instruments.  
+(v) the borrower’s outstanding securities have been delisted, or are in the 
+process of being delisted, or are under threat of being delisted from 
+an exchange due to noncompliance with the listing requirements or 
+for financial reasons. 
+(4) an actual or expected significant change in the financial instrument’s external 
+credit rating.
+
+--- PDF PAGE 60 ---
+Reserve Bank of India (Commercial Banks-Asset Classification, Provisioning and Income Recognition) Directions, 2026 
+60 
+ 
+(5) an actual or expected internal credit rating downgrade for the borrower or 
+decrease in behavioural scoring used to assess credit risk internally  
+(6)  existing or forecasted adverse changes in business, financial or economic 
+conditions that are expected to cause a significant change in the borrower’s 
+ability to meet its debt obligations, such as an actual or expected increase in 
+interest rates or an actual or expected significant increase in unemployment 
+rates 
+(7) an actual or expected significant change in the operating results of the 
+borrower. Examples include actual or expected declining revenues or margins, 
+increasing operating risks, working capital deficiencies, decreasing asset 
+quality, increased balance sheet leverage, liquidity, management problems or 
+changes in the scope of business or organisational structure (such as the 
+discontinuance of a segment of the business) that results in a significant change 
+in the borrower’s ability to meet its debt obligations.  
+(8) significant increases in credit risk on other financial instruments of the same 
+issuer/ borrower.  
+(9) an actual or expected significant adverse change in the regulatory, economic, 
+or technological environment of the borrower that results in a significant change 
+in the borrower’s ability to meet its debt obligations, such as a decline in the 
+demand for the borrower’s sales product because of a shift in technology.  
+(10) 
+significant changes in the value of the collateral supporting the obligation 
+or in the quality of third-party guarantees or credit enhancements, which are 
+expected to reduce the borrower’s economic incentive to make scheduled 
+contractual payments or to otherwise have an effect on the probability of a 
+default occurring. For example, if the value of collateral declines because house 
+prices decline, borrowers in some jurisdictions have a greater incentive to 
+default on their mortgages. 
+(11) 
+a significant change in the quality of the guarantee provided by a 
+shareholder (or an individual’s parents) if the shareholder (or parents) have an 
+incentive and financial ability to prevent default by capital or cash infusion.  
+(12) 
+significant changes, such as reductions in financial support from a parent 
+entity or other affiliate or an actual or expected significant change in the quality
+
+==========================================================================================
+Q03 | Rank 2 | MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7.pdf | Candidate page 17
+Question: What process applies to disbursing a digital loan to a borrower?
+
+--- PDF PAGE 16 ---
+Reserve Bank of India (Commercial Banks-Asset Classification, Provisioning and Income Recognition) Directions, 2026 
+16 
+ 
+(i) In respect of export project finance, there could be instances where the 
+actual importer has paid the dues to the commercial bank abroad but 
+the commercial bank in turn is unable to remit the amount due to 
+political developments such as war, strife, UN embargo, etc. 
+In such cases, where the lending bank is able to establish through 
+documentary evidence that the importer has cleared the dues in full by 
+depositing the amount in the commercial bank abroad before it turned 
+into NPA in the books of the bank, but the importer's country is not 
+allowing the funds to be remitted due to political or other reasons, the 
+asset classification may be made after a period of one year from the 
+date the amount was deposited by the importer in the commercial bank 
+abroad. 
+10. A bank shall further classify non-performing assets into the following categories 
+based on the period for which the asset has remained non-performing and the 
+realizability of the dues. 
+(i) Sub-standard asset:  An asset, which has remained NPA for a period 
+less than or equal to twelve months. A Sub-standard asset will have well 
+defined credit weaknesses that jeopardise the liquidation of the debt and 
+is characterised by the distinct possibility that the bank will sustain some 
+loss, if deficiencies are not corrected. 
+(ii) Doubtful asset: An asset, which has remained in the substandard 
+category for a period of twelve months. A doubtful asset has all the 
+weaknesses inherent in assets that were classified as substandard, with 
+the added characteristic that the weaknesses make collection or 
+liquidation in full – on the basis of currently known facts, conditions and 
+values – highly questionable and improbable. 
+(iii) Loss asset: An asset, where loss has been identified by a bank or 
+internal or external auditors or the inspection conducted by the Reserve 
+Bank of India, but the amount has not been written off wholly by the bank. 
+A loss asset is considered uncollectible and of such little value that its 
+continuance as a financial asset is not warranted although there may be 
+some salvage or recovery value.
+
+--- PDF PAGE 17 ---
+Reserve Bank of India (Commercial Banks-Asset Classification, Provisioning and Income Recognition) Directions, 2026 
+17 
+ 
+B. Other Prudential Norms applicable to a bank 
+11. The asset classification norms under these Directions shall be without prejudice to 
+the requirements as laid down under Reserve Bank of India (Commercial Banks – 
+Transfer and Distribution of Credit Risk) Directions, as amended from time to time.  
+12. A bank shall ensure that while granting credit facilities, realistic repayment 
+schedules are fixed on the basis of borrower’s cash flows. This would go a long 
+way in facilitating prompt repayment and improving the record of recovery.  
+13. In order to enhance transparency, lenders shall ensure that the loan contract 
+provides for, inter alia, exact due dates for repayment of loan, breakup between 
+principal and interest, schedule of other charges, illustration of SMA/ NPA 
+classification and its impact on credit profile of the borrower, schema for 
+appropriation of repayments2 etc. The borrower shall be apprised of the same at 
+the time of loan sanction and also at the time of any subsequent changes to the 
+sanction terms/ loan agreement till full repayment of the loan. 
+14. A bank shall flag a borrower account as overdue, if so, as part of their day-end 
+processes for the due date, irrespective of the time of running such processes. 
+15. Similarly, bank shall establish appropriate internal systems (including technology 
+enabled processes) for proper, timely identification and classification of assets, on 
+the basis of objective criteria of record of recovery. Classification of borrower 
+accounts as NPA shall be done as part of day-end process for the relevant date 
+and the NPA classification date shall be the calendar date for which the day-end 
+process is run. Thus, the date of NPA shall reflect the asset classification status of 
+an account at the day-end of that calendar date. 
+Illustration: If due date of a loan account is March 31, 2021, and full dues are not 
+received before the lending institution runs the day-end process for this date, the 
+date of overdue shall be March 31, 2021. 
+If the account continues to remain overdue further, it shall get classified as NPA 
+upon running day-end process on June 29, 2021.  
+ 
+2 It shall be applied across all loan accounts in a uniform and consistent manner. In the case of non-
+performing assets, appropriation sequence shall also consider any legal requirement for accounts under 
+insolvency/ recovery proceedings.
+
+--- PDF PAGE 18 ---
+Reserve Bank of India (Commercial Banks-Asset Classification, Provisioning and Income Recognition) Directions, 2026 
+18 
+ 
+Annex 3 of these Directions contains requirements relating to automation of Asset 
+Classification with respect to NPAs/NPIs. 
+16. A bank shall compute their Gross Advances, Net Advances, Gross NPAs and Net 
+NPAs as per the format specified under Annex 4 of these Directions.
+
+==========================================================================================
+Q03 | Rank 3 | MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7.pdf | Candidate page 8
+Question: What process applies to disbursing a digital loan to a borrower?
+
+--- PDF PAGE 7 ---
+Reserve Bank of India (Commercial Banks-Asset Classification, Provisioning and Income Recognition) Directions, 2026 
+7 
+ 
+(15) “Loss allowance” means an accounting provision for ECL on financial 
+instruments, which come under the purview of these Directions.  
+(16) “Micro Enterprises, Small Enterprises, and Medium Enterprises” shall be in 
+terms of the Master Direction - Lending to Micro, Small & Medium Enterprises 
+(MSME) Sector dated July 24, 2017, as amended from time to time. 
+(17) “Out of order status” – a cash credit / overdraft (CC / OD) loan shall be treated 
+as ‘out of order’ if any of the following conditions get satisfied: 
+(i) 
+the outstanding balance remains continuously in excess of the sanctioned 
+limit/ drawing power for ninety days; 
+(ii) 
+there are no credits continuously for ninety days; 
+(iii) credits are not enough to cover the interest debited during the previous 
+ninety days period. 
+Explanation 1: ‘Previous ninety days period’ referred to in Sl. No. (iii) above 
+shall be inclusive of the day for which the day-end process is being run. 
+Explanation 2: The definition of “out of order” shall be applicable to all      
+funded loan products which are not in the nature of a term loan, except credit 
+cards. 
+(18) “Overdraft” means a credit facility, under which a borrower is allowed to 
+drawdown an agreed sum (credit limit) in excess of credit balance in their account. 
+The overdraft facility may be secured (against fixed/ term deposits and other 
+securities, like small saving instruments, surrender value of insurance policies, etc.) 
+or clean (i.e., without any security). The overdraft facility might be granted on the 
+borrower’s current account, savings deposits account or temporary overdraft on 
+credit accounts. 
+(19) “overdue status” means any amount due to a bank including principal or 
+interest shall be treated as ‘overdue’ if it is not paid on the due date fixed by the 
+bank. 
+(20) “Purchased or originated credit-impaired financial asset” (POCI) means 
+financial assets that are credit-impaired on initial recognition.
+
+--- PDF PAGE 8 ---
+Reserve Bank of India (Commercial Banks-Asset Classification, Provisioning and Income Recognition) Directions, 2026 
+8 
+ 
+(21) “Review” of a financial asset shall refer to the process undertaken by the bank 
+to evaluate the performance of the financial asset vis-à-vis the sanction terms to 
+identify any SICR. 
+(22) “Renewal” of a financial asset which is a revolving credit facility (cash credit, 
+overdraft), shall refer to the process by which a bank undertakes a fresh review of 
+the existing revolving credit facility whose sanctioned term has lapsed or is due to 
+lapse, for continuation of the facility on the same or revised terms and conditions. 
+(23) “Reporting date” is the end of period on which a bank is required to prepare its 
+books of accounts under statute or under a regulation. 
+(24) “Secured portion of a financial instrument” is the extent to which the financial 
+instrument is covered by the realisable value of the tangible security to which the 
+bank has a valid recourse, and the realisable value is estimated on a realistic basis. 
+(25) “short duration crops” shall mean crops with anticipated duration from sowing 
+to marketing up to twelve months.  
+(26) “Significant Increase in Credit Risk” (SICR) is a significant or material change 
+in the estimated “Default” Risk over the remaining expected life of the financial 
+instrument.  
+(27) “Standard assets” for the purpose of these directions shall mean exposures 
+which are not classified as non-performing asset. 
+(28) “Term Loan” refers to a fund-based credit facility of a fixed principal amount 
+made available by a bank to a borrower with all of the following features: 
+(i) The sanctioned limit is disbursed in one or more instalments and is 
+repayable in accordance with a predetermined amortization schedule, 
+either in instalments or as a bullet on the stated due date. 
+(ii) Once disbursed, the sanctioned limit cannot be restored/ replenished 
+upon repayment of a whole or part of the principal amount. 
+(29) “Transaction cost” means the incremental costs that are directly attributable to 
+the acquisition, issue or disposal of a financial asset. 
+(30) The terms, “Date of Commencement of Commercial Operations (DCCO)”, and 
+”financial closure” shall have the same meaning given in the Reserve Bank of India
+
+--- PDF PAGE 9 ---
+Reserve Bank of India (Commercial Banks-Asset Classification, Provisioning and Income Recognition) Directions, 2026 
+9 
+ 
+(Commercial Banks – Resolution of Stressed Assets) Directions, 2025, as amended 
+from time to time. 
+(31) “Commercial Real Estate – Acquisition, Development and Construction 
+Exposures” - CRE(ADC)– shall have the same meaning given in Reserve Bank of 
+India (Commercial Banks - Capital Charge for Credit Risk – Standardised 
+Approach) Directions, 2026.  
+(32) “Commercial Real Estate – Residential Housing (ADC)” - CRE-RH (ADC)- shall 
+have the same meaning given in Reserve Bank of India (Commercial Banks - 
+Capital Charge for Credit Risk – Standardised Approach) Directions, 2026.  
+7. All other expressions, unless defined in the respective parts, shall have the same 
+meaning as have been assigned to them under the Banking Regulation Act, 1949 
+or the Reserve Bank of India Act, 1934 or any statutory modification or re-
+enactment thereto or any other relevant regulation or as used in commercial 
+parlance, as the case may be.
+
+==========================================================================================
+Q03 | Rank 4 | MD39857992A3DBE7946619F0F76DF81E472CF_5502230de7.pdf | Candidate page 7
+Question: What process applies to disbursing a digital loan to a borrower?
+
+--- PDF PAGE 6 ---
+Reserve Bank of India (Commercial Banks-Asset Classification, Provisioning and Income Recognition) Directions, 2026 
+6 
+ 
+shall apply solely for the purpose of these Directions and shall be without prejudice 
+to the meaning of term ‘default’ as defined under any other regulatory instructions. 
+(6) “Effective interest rate” is the rate that exactly discounts estimated future cash 
+flows through the expected life of the instrument to the gross carrying amount of a 
+financial asset.  
+(7) “Expected credit loss” means the weighted average of credit losses under 
+different scenarios with the respective probability of the various scenarios as the 
+weights. 
+(8) “12-month ECL” means the portion of lifetime ECL that represent the expected 
+credit losses that result from default events on a financial instrument that are 
+possible within 12 months from the reporting date.  
+(9) “Fair Value through Profit and Loss (FVTPL)” means those financial assets 
+classified as such in terms of the ‘Reserve Bank of India (Commercial Banks – 
+Classification, Valuation and Operation of Investment Portfolio) Directions, 2025, 
+as amended from time to time. 
+(10) “Financial asset” means any asset that is: 
+(i) 
+cash; 
+(ii) 
+an equity instrument of another entity; or 
+(iii) a contractual right to receive cash, or another financial asset from another 
+entity, or to exchange financial assets or financial liabilities with another 
+entity under conditions that are potentially favourable to the entity. 
+(11) “Financial instrument” means any contract that gives rise to a financial asset of 
+one entity and a financial liability or equity instrument of another entity. 
+(12) “Gross carrying amount of a financial asset” is the amortised cost of a financial 
+asset, before adjusting for any loss allowance. 
+(13) “Lifetime ECL” is the ECL that result from all possible default events over the 
+expected life of a financial instrument. 
+(14) “Long duration” crops mean crops which are not short duration crops. The crop 
+season for long duration crops i.e., anticipated period from sowing to marketing is 
+more than twelve months and up to eighteen months.
+
+--- PDF PAGE 7 ---
+Reserve Bank of India (Commercial Banks-Asset Classification, Provisioning and Income Recognition) Directions, 2026 
+7 
+ 
+(15) “Loss allowance” means an accounting provision for ECL on financial 
+instruments, which come under the purview of these Directions.  
+(16) “Micro Enterprises, Small Enterprises, and Medium Enterprises” shall be in 
+terms of the Master Direction - Lending to Micro, Small & Medium Enterprises 
+(MSME) Sector dated July 24, 2017, as amended from time to time. 
+(17) “Out of order status” – a cash credit / overdraft (CC / OD) loan shall be treated 
+as ‘out of order’ if any of the following conditions get satisfied: 
+(i) 
+the outstanding balance remains continuously in excess of the sanctioned 
+limit/ drawing power for ninety days; 
+(ii) 
+there are no credits continuously for ninety days; 
+(iii) credits are not enough to cover the interest debited during the previous 
+ninety days period. 
+Explanation 1: ‘Previous ninety days period’ referred to in Sl. No. (iii) above 
+shall be inclusive of the day for which the day-end process is being run. 
+Explanation 2: The definition of “out of order” shall be applicable to all      
+funded loan products which are not in the nature of a term loan, except credit 
+cards. 
+(18) “Overdraft” means a credit facility, under which a borrower is allowed to 
+drawdown an agreed sum (credit limit) in excess of credit balance in their account. 
+The overdraft facility may be secured (against fixed/ term deposits and other 
+securities, like small saving instruments, surrender value of insurance policies, etc.) 
+or clean (i.e., without any security). The overdraft facility might be granted on the 
+borrower’s current account, savings deposits account or temporary overdraft on 
+credit accounts. 
+(19) “overdue status” means any amount due to a bank including principal or 
+interest shall be treated as ‘overdue’ if it is not paid on the due date fixed by the 
+bank. 
+(20) “Purchased or originated credit-impaired financial asset” (POCI) means 
+financial assets that are credit-impaired on initial recognition.
+
+--- PDF PAGE 8 ---
+Reserve Bank of India (Commercial Banks-Asset Classification, Provisioning and Income Recognition) Directions, 2026 
+8 
+ 
+(21) “Review” of a financial asset shall refer to the process undertaken by the bank 
+to evaluate the performance of the financial asset vis-à-vis the sanction terms to 
+identify any SICR. 
+(22) “Renewal” of a financial asset which is a revolving credit facility (cash credit, 
+overdraft), shall refer to the process by which a bank undertakes a fresh review of 
+the existing revolving credit facility whose sanctioned term has lapsed or is due to 
+lapse, for continuation of the facility on the same or revised terms and conditions. 
+(23) “Reporting date” is the end of period on which a bank is required to prepare its 
+books of accounts under statute or under a regulation. 
+(24) “Secured portion of a financial instrument” is the extent to which the financial 
+instrument is covered by the realisable value of the tangible security to which the 
+bank has a valid recourse, and the realisable value is estimated on a realistic basis. 
+(25) “short duration crops” shall mean crops with anticipated duration from sowing 
+to marketing up to twelve months.  
+(26) “Significant Increase in Credit Risk” (SICR) is a significant or material change 
+in the estimated “Default” Risk over the remaining expected life of the financial 
+instrument.  
+(27) “Standard assets” for the purpose of these directions shall mean exposures 
+which are not classified as non-performing asset. 
+(28) “Term Loan” refers to a fund-based credit facility of a fixed principal amount 
+made available by a bank to a borrower with all of the following features: 
+(i) The sanctioned limit is disbursed in one or more instalments and is 
+repayable in accordance with a predetermined amortization schedule, 
+either in instalments or as a bullet on the stated due date. 
+(ii) Once disbursed, the sanctioned limit cannot be restored/ replenished 
+upon repayment of a whole or part of the principal amount. 
+(29) “Transaction cost” means the incremental costs that are directly attributable to 
+the acquisition, issue or disposal of a financial asset. 
+(30) The terms, “Date of Commencement of Commercial Operations (DCCO)”, and 
+”financial closure” shall have the same meaning given in the Reserve Bank of India
+
+==========================================================================================
+Q03 | Rank 5 | 399MDAD236E83FDD240EEB29F1F5E2DBAD333_f3615c6a09.pdf | Candidate page 10
+Question: What process applies to disbursing a digital loan to a borrower?
+
+--- PDF PAGE 9 ---
+9 
+ 
+Chapter V – Reimbursement of pension payments 
+13. Link branches of ABs shall submit reimbursement claims to Central Accounts Section 
+(CAS), Nagpur, RBI / Government Banking Divisions (GBDs) of respective Regional 
+Offices (ROs) for CG / SG pension payments, respectively. 
+14. Single Window System (SWS) was introduced to facilitate prompt settlement of 
+reimbursement claims and reconciliation. The underlying objective is to make each 
+pension paying bank responsible in its own right to effect settlement without the 
+intervention of RBI offices, in the process, eliminating cause of delay in reimbursement 
+claims.
+
+--- PDF PAGE 10 ---
+10 
+ 
+Chapter VI – Life Certificate 
+ 
+A. Issuance of Acknowledgement 
+15. In order to alleviate the hardships faced by pensioners, ABs shall mandatorily issue 
+duly signed acknowledgements against receipt of life certificate. ABs shall also consider 
+updating the receipt of life certificates in their Core Banking Solution (CBS) and issue a 
+system-generated acknowledgement which would serve the twin purpose of 
+acknowledgement as well as real-time-updation of records. ABs shall provide digital 
+acknowledgment in respect of digital life certificate submitted by the pensioner. 
+B. Jeevan Pramaan 
+16. ‘Jeevan Pramaan’, a digital life certificate launched by Central Pension Accounting 
+Office (CPAO), Ministry of Finance (MoF), Government of India (GoI), based on Aadhaar 
+Biometric Authentication, has simplified the process of submission of life certificate, 
+facilitating accuracy and timeliness in disbursal of pensions. ABs shall refer to the orders 
+contained in Office Memorandum dated November 14, 2014, issued by the CPAO 
+forwarded to all ABs and SGs / Union Territories (UTs), as amended from time-to-time. 
+Similar amendments in the pension regulations of various CG Ministries (e.g., Ministry of 
+Railways, Department of Posts, etc.) shall also be referred. All ABs disbursing 
+Government pension shall take necessary action to implement the scheme and issue 
+necessary instructions to all their branches concerned and dealing staff. All ABs shall 
+work towards creating awareness about ‘Jeevan Pramaan’ among their pensioner-
+customers through their branches, websites and other means. ABs shall also suitably 
+amend the FAQs on pension payments posted on their respective websites and provide 
+a link to the website of ‘Jeevan Pramaan.’
+
+--- PDF PAGE 11 ---
+11 
+ 
+Chapter VII – Customer Service 
+ 
+A. Role of branches maintaining pension accounts 
+17. The AB branch that maintains pension accounts and also calculates pension should 
+continue to be the point of referral for the pensioner.  
+ 
+B. Sympathetic treatment of pensioners 
+18. All branches maintaining pension accounts should guide and assist the pensioners 
+in all their dealings with the AB. 
+19. All ABs disbursing pension shall provide considerate and sympathetic customer 
+service to the pensioners, especially to those pensioners who are of old age. 
+ 
+C. Adherence to recommendations of Prabhakar Rao Committee on Customer 
+Service 
+20. All ABs shall issue instructions to their dealing branches to adhere to the 
+recommendations of the Prabhakar Rao Committee relating to pension payments. A 
+checklist shall be provided to the inspecting officers/ auditors, which shall, at a minimum, 
+include the illustrative items given in Annex 1. ABs shall also instruct their internal 
+auditors/ inspectors to comment on the quality of customer service offered to the 
+pensioners in their reports, which should be made available to RBI’s inspecting officers, 
+as and when they visit the branches. 
+D. Appointment of Nodal Officers (NOs) 
+21. To provide hassle free service to the pensioners, there should be a forum for regular 
+interaction and settlement of grievances. Accordingly, ABs should appoint one/two NOs 
+at each Region/Zone for monitoring the resolution of grievances of pensioners on 
+regular basis and the General Manager (GM) / Chief General Manager (CGM)
+
+==========================================================================================
+Q04 | Rank 1 | 171MD_f86e3712e6.pdf | Candidate page 38
+Question: Can a lending service provider collect repayments into its own bank account?
+
+--- PDF PAGE 37 ---
+37 
+ 
+F.4 Usage of Cloud Computing Services 
+91. Several cloud deployment and service models have emerged over time. These are 
+generally based on the extent of technology stack that is proposed to be adopted by 
+the consuming entity. 
+(1) Example - 1: (i) Some cloud services are:  
+(a) Infrastructure as a Service (IaaS): The service provides computing, 
+storage, network, and other basic resources so that the client can develop 
+and deploy their applications.  
+(b) Platform as a Service (PaaS): The service provides software for building 
+application, middleware, database, development environment, and other 
+tools along with the infrastructure to the client.  
+(c) Software as a Service (SaaS): Client uses the application(s) provided by 
+the service provider on a cloud infrastructure.  
+(ii) Besides the three common application services, Cloud Service Providers 
+(CSPs) also provide a range of services, viz., Database as a Service, Security 
+as a Service, Storage as a Service, and others with varying risk levels.  
+(2) Example - 2: Some of the popular deployment models for delivery of cloud 
+services are Private Cloud, Public Cloud, Hybrid Cloud, and Community Cloud. 
+92. Considering the varied services, benefits, and risk profiles associated with the cloud 
+deployment and service models, a bank that uses cloud services for storage, 
+computing and movement of data in cloud environments shall, in addition to other 
+applicable provisions in these Directions: 
+(i) undertake a comprehensive assessment of its business strategy and goals 
+adopted to the existing IT applications’ footprint and associated costs. Such 
+assessment shall include, but not be limited to, an analysis of various heads of 
+cloud-related expenditure, such as application refactoring, integration, 
+consulting, migration, and projected recurring expenditure depending on the 
+nature of workloads. The extent of cloud adoption may vary, ranging from 
+migration of non-business critical workloads to the cloud, to deployment of
+
+--- PDF PAGE 38 ---
+38 
+ 
+critical business applications such as SaaS, or other combinations in between, 
+and shall be determined based on a duly conducted business technology risk 
+assessment; 
+(ii) ensure, inter alia, that the ‘IT outsourcing policy’, referred to in paragraph 57 of 
+these Directions, addresses the entire lifecycle of data, i.e., covering the entire 
+span of time from generation of the data, to its entry into the cloud, and till the 
+data is permanently erased or deleted. It shall also ensure that specified 
+procedures are consistent with business needs, and legal and regulatory 
+requirements; 
+(iii) take into account cloud service specific factors, viz., multi-tenancy, and multi-
+location storing or processing of data, and attendant risks while establishing 
+appropriate risk management framework; 
+(iv) implement necessary controls by referring to the cloud security best practices, 
+as per applicability of the shared responsibility model between the bank and the 
+Cloud Service Provider (CSP); 
+For cloud security best practices, a bank may refer to, inter alia, NIST SP 800-
+210 
+General 
+Access 
+Control 
+Guidance 
+for 
+Cloud 
+Systems 
+https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-210.pdf 
+(v) put in place strong cloud governance by adopting and demonstrating a well-
+established and documented cloud adoption policy. Such a policy shall, inter 
+alia,  
+(a) 
+identify the services that can be moved to the cloud;  
+(b) 
+enable and support protection of various stakeholder interests; 
+(c) 
+ensure compliance with regulatory requirements, including those on 
+privacy, security, data sovereignty, recoverability, and data storage 
+requirements, aligned with data classification; and 
+(d) 
+provide for appropriate due diligence to manage and continually 
+monitor the risks associated with CSPs;
+
+--- PDF PAGE 39 ---
+39 
+ 
+(vi) ensure that the selection of a CSP is based on a comprehensive risk 
+assessment of the CSP. A bank shall enter into a contract only with CSPs that 
+are subject to jurisdictions that uphold enforceability of agreements and the 
+rights available thereunder to the bank, including those relating to aspects such 
+as data storage, data protection, and confidentiality; 
+(vii) ensure that the service and technology architecture supporting cloud-based 
+applications is built in adherence to globally recognised architecture principles 
+and standards. The technology architecture shall: 
+(a) 
+provide for a standard set of tools and processes to manage 
+containers, images, and releases; 
+(b) 
+provide for a secure container-based data management, where 
+encryption keys and Hardware Security Modules are under the control 
+of the bank; 
+(c) 
+be protected against data integrity and confidentiality risks, and 
+against co-mingling of data, in case of multi-tenancy environments; 
+and 
+(d) 
+be resilient and enable smooth recovery in case of failure of any one 
+or combination of components across the cloud architecture with 
+minimal impact on data / information security; 
+(viii) agree upon the Identity and Access Management (IAM) with the CSP and 
+ensure that role-based access to the cloud hosted applications, both in respect 
+of user-access and privileged-access, is provided. The bank shall: 
+(a) 
+establish stringent access controls, as applicable for an on-premises 
+application, for IAM for cloud-based applications; 
+(b) 
+ implement segregation of duties, role conflict matrix for all kinds of 
+user-access, and privileged-access roles in the cloud-hosted 
+application irrespective of the cloud service model; 
+(c) 
+ensure that access provisioning is governed by principles of ‘need to 
+know’, and ‘least privileges’; and
+
+==========================================================================================
+Q04 | Rank 2 | 159MD_1231dda2de.pdf | Candidate page 33
+Question: Can a lending service provider collect repayments into its own bank account?
+
+--- PDF PAGE 32 ---
+32  
+  
+Lending – Targets and Classification) Directions, 2025 (as amended from time to time), 
+can claim priority sector status in respect of their share of credit under CLA. 
+B. 
+Interest Rate and Other Fees/ Charges 
+107. The interest rate and any other fees / charges on the underlying loans charged 
+to the borrower shall be based on the contractual agreement, subject to the regulatory 
+norms applicable to the REs. Specifically, the final interest rate charged to the 
+borrower shall be the blended interest rate which is calculated as an average rate of 
+interest derived from the interest rates charged by respective REs, as per their internal 
+lending policies and risk profile of the same or similar borrower, weighted by the 
+proportionate funding share of concerned REs under CLA. 
+108. Any change in rates by respective REs under CLA will be made as per their 
+credit policy and extant regulatory norms, and the same shall be reflected in the 
+updated blended rate and communicated to the borrower. 
+109. Any fees / charges payable by the borrower in addition to the blended interest 
+rate shall be incorporated in computation of annual percentage rate (APR) and 
+disclosed appropriately in the KFS as prescribed in the paragraph 105 of these 
+Directions. 
+110. As part of the credit policy, the bank shall lay down the objective criteria for fees/ 
+charges payable for lending services, depending upon relevant factors such as the 
+nature of service provided, quantum of loan, etc. Such fees/ charges shall not involve, 
+directly or indirectly, any element of credit enhancement/ default loss guarantee unless 
+permitted otherwise. 
+Explanation  
+(1) Credit enhancement shall have the same meaning as defined in Part A of this 
+Direction.  
+(2) Default loss guarantee is a contractual arrangement, called by whatever name, 
+between the originating RE and partner RE, under which the former guarantees to 
+compensate the latter, for loss due to default up to a certain percentage of the loan 
+portfolio of the RE, specified upfront. Any other implicit guarantee of similar nature 
+linked to the performance of the loan portfolio of the RE and specified upfront, shall 
+also be covered under the definition of DLG
+
+--- PDF PAGE 33 ---
+33  
+  
+C. 
+Operational Arrangements 
+111. The CLA shall entail an irrevocable commitment on the part of partner RE to 
+take into its books, on back to back basis, its share of the individual loans as originated 
+by the originating RE. 
+112. The CLA shall ensure that the respective shares of the REs are reflected in the 
+books of both REs without delay after disbursement by the originating RE to the 
+borrower, in any case not later than 15 calendar days from the date of disbursement. 
+113. Originating bank shall also ensure that it transfers the loan under CLA only to 
+the partner RE, as per the ex-ante agreement and as specified in the KFS at the time 
+of sanction of loan. 
+114. If the originating bank is unable to transfer the share of the exposure to the 
+partner RE under CLA within 15 calendar days for any reason, then the loan/s shall 
+remain on the books of the originating bank and can be transferred to other eligible 
+lenders only under the provisions of Part A of this Direction.  
+115. Each RE (including bank) shall maintain a borrower’s account individually for 
+its respective share. 
+116. All transactions (disbursements / repayments) between the REs, as well as with 
+the borrower, shall be routed through an escrow account maintained with a bank 
+(which could also be one of the REs involved in CLA). The agreement shall clearly 
+specify the manner of appropriation between the originating and partner REs. 
+117. The loans under the CLA shall be included in the scope of internal/ statutory 
+audit in each RE to ensure adherence to their respective internal guidelines, terms of 
+the agreement and applicable regulatory requirements. 
+118. Banks shall implement a business continuity plan to ensure uninterrupted 
+service to their borrowers till repayment of the loans, in the event of termination of CLA 
+between the REs. 
+119. A bank involved under CLA shall comply with the prescribed norms under the 
+Reserve Bank of India (Commercial Banks – Know Your Customer) Directions, 2025 
+as amended from time to time. Bank may rely upon the originating RE for “Customer 
+Identification Process” as per the provisions of the said Directions on KYC.
+
+--- PDF PAGE 34 ---
+34  
+  
+120. Banks shall be guided by the fair practice code and grievance redressal 
+mechanism as applicable to them. 
+D. 
+Reporting to credit information companies (CICs) 
+121. Banks shall adhere to the extant requirements of reporting to CICs for their 
+share of the loan account, as per the provisions of the Credit Information Companies 
+(Regulation) Act, 2005 and the Rules and Regulations issued by RBI therein, from time 
+to time. 
+E. 
+Default Loss Guarantee 
+122. Originating bank may provide default loss guarantee up to five per cent of loans 
+outstanding in respect of loans under CLA. Provision of such default loss guarantee 
+shall be governed mutatis mutandis in terms of Reserve Bank of India (Commercial 
+Banks – Credit Facilities) Directions, 2025 as amended from time to time. 
+F. 
+Asset Classification Norms 
+123. Banks shall apply a borrower-level asset classification for their respective 
+exposures to a borrower under CLA, implying that if either of the REs classifies its 
+exposure to a borrower under CLA as SMA / NPA on account of default in the CLA 
+exposure, the same classification shall be applicable to the exposure of the other RE 
+to the borrower under CLA. Banks shall put in place a robust mechanism for sharing 
+relevant information in this regard on a near-real time basis, and in any case latest by 
+end of the next working day. 
+G. 
+Transfer of Loan Exposures 
+124. Any subsequent transfer of loan exposures originated under CLA to third 
+parties, or any inter-se transfer of such loan exposures by banks, shall be strictly in 
+compliance with the provisions of Part A of this Direction. Such transfers to a third 
+party, however, can be done only with the mutual consent of both the originating and 
+partner REs. 
+H. 
+Disclosures 
+125. In addition to the applicable disclosure requirements under extant regulations, 
+Banks shall also prominently disclose on their website, a list of all active CLA partners.
+
+==========================================================================================
+Q04 | Rank 3 | 472MDACBA450D67234F52BA2983DA6AED9DFC_913cec2048.pdf | Candidate page 6
+Question: Can a lending service provider collect repayments into its own bank account?
+
+--- PDF PAGE 5 ---
+5 
+ 
+Chapter-II: Boundary between the banking book and the trading book  
+A. Scope of the trading book 
+6. 
+Trading book, for the purpose of capital adequacy, shall include all 
+instruments that are classified as ‘Held for Trading’ as per Reserve Bank of India 
+(Commercial Banks – Classification, Valuation, and Operation of Investment 
+Portfolio) Directions, 2025. All other items shall be included in the banking book and 
+attract corresponding capital charge for credit risk (or counterparty credit risk, where 
+applicable). Accordingly, instruments classified under HTM, AFS, FVTPL (non-HFT), 
+and investments in own subsidiaries, joint ventures and associates shall be part of 
+the banking book and shall not attract market risk capital charge, except as per 
+paragraphs 16 and 26(2). 
+B. Restrictions on reclassifying instruments between the regulatory books 
+7. 
+In addition to the conditions set out in paragraph 41 and Chapter VII of the 
+Reserve Bank of India (Commercial Banks – Classification, Valuation, and Operation 
+of Investment Portfolio) Directions, 2025, any reclassification of instruments between 
+the trading book and the banking book after initial designation shall be subject to the 
+provisions of paragraphs 8 to 10 below. Restrictions as per Chapter VII of the 
+Directions ibid also apply to reclassification between FVTPL (HFT) and FVTPL (non-
+HFT) sub-categories. 
+8. 
+A bank shall not reclassify instruments between the trading book and the 
+banking book for regulatory arbitrage, i.e., with the intention of achieving lower 
+capital requirements. 
+9. 
+In case the instrument has been reclassified between the trading book and 
+the banking book, regardless of whether the reclassification has been made at the 
+discretion of the bank or is beyond the bank’s control (for example, in case of 
+delisting of an equity), a bank shall: 
+(1) 
+determine its total capital requirement (for both banking book and trading 
+book) immediately before and after the reclassification; and 
+(2) 
+if the bank’s total capital requirement is reduced as a result of reclassification, 
+the bank shall maintain the difference as a disclosed Pillar 1 capital 
+surcharge, in addition to the capital requirements of the book into which the
+
+--- PDF PAGE 6 ---
+6 
+ 
+instruments have been reclassified. A bank is not required to calculate the 
+Pillar 1 capital surcharge on an ongoing basis. 
+10. 
+A bank may factor in a run-off to the surcharge referred in paragraph 9(2) 
+above as such positions mature, expire or are sold / terminated, in a manner agreed 
+with the Department of Supervision, RBI.  
+C. Treatment of internal risk transfers 
+11. 
+A bank shall not take into account any internal risk transfers from the trading 
+book to the banking book when determining the regulatory capital requirements. 
+12. 
+For internal risk transfers from the banking book to the trading book, 
+provisions of paragraphs 13 to 21 shall apply. A bank may refer to paragraph 109 of 
+the Reserve Bank of India (Commercial Banks – Classification, Valuation, and 
+Operation of Investment Portfolio) Directions, 2025, for the accounting treatment of 
+internal risk transfers.  
+C.1 
+Internal risk transfer of credit risk from banking book to trading book 
+13. 
+A bank can hedge risk in the banking book either directly through an external 
+hedge or through internal risk transfer. When a bank hedges a banking book credit 
+risk exposure using a hedging instrument purchased in its trading book (i.e., using an 
+internal risk transfer), 
+(1) 
+The credit exposure in the banking book is deemed to be hedged for capital 
+requirement purposes, if and only if: 
+(i) the trading book enters into an external hedge with an eligible third-party 
+protection provider that exactly matches the internal risk transfer; and 
+(ii) the external hedge meets the requirements of paragraph 128 of the Reserve 
+Bank of India (Commercial Banks - Prudential Norms on Capital Adequacy) 
+Directions, 2025, vis-à-vis the banking book exposure. With respect to 
+paragraph 128(5)(iv) of the Reserve Bank of India (Commercial Banks - 
+Prudential Norms on Capital Adequacy) Directions, 2025, the cap of 60 per 
+cent on a credit derivative without a restructuring obligation only applies with 
+regard to recognition of credit risk mitigation of the banking book instrument 
+for regulatory capital purposes and not with regard to the amount of the 
+internal risk transfer.
+
+--- PDF PAGE 7 ---
+7 
+ 
+(2) 
+External hedges for the purposes of paragraph 13(1) can be made up of 
+multiple transactions with multiple counterparties as long as the aggregate external 
+hedge exactly matches the internal risk transfer, and the internal risk transfer exactly 
+matches the aggregate external hedge. 
+14. 
+Where the requirements in paragraph 13 are fulfilled, the banking book 
+exposure is deemed to be hedged by the banking book leg of the internal risk 
+transfer for capital purposes in the banking book. Moreover, both the trading book 
+leg of the internal risk transfer and the external hedge shall be reckoned for the 
+market risk capital requirements. 
+15. 
+Where the requirements in paragraph 13 are not fulfilled, the banking book 
+exposure is not deemed to be hedged by the banking book leg of the internal risk 
+transfer for capital purposes in the banking book. Moreover, the third-party external 
+hedge shall be fully included in the market risk capital requirements and the trading 
+book leg of the internal risk transfer shall be fully excluded from the market risk 
+capital requirements. Similar treatment applies for general interest rate risk transfer, 
+in case the conditions in paragraph 17 are not met. 
+16. 
+A banking book short credit position created by an internal risk transfer and 
+not capitalised under the banking book rules shall be capitalised under the market 
+risk rules together with the trading book exposure. Banking book instruments that are 
+over-hedged by their respective documented internal risk transfers create a short 
+(risk) position in the banking book. 
+C.2 
+Internal risk transfer of general interest rate risk (GIRR) from banking 
+book to trading book 
+17. 
+When a bank hedges a banking book interest rate risk exposure using an 
+internal risk transfer with its trading book, the trading book leg of the internal risk 
+transfer shall be treated as a trading book instrument under the market risk 
+framework, if and only if: 
+(1) 
+the internal risk transfer of the banking book interest rate risk that is being 
+hedged and the sources of such risk are documented; 
+(2) 
+the internal risk transfer is conducted with a dedicated ‘GIRR internal risk 
+transfer desk’, which has been specifically approved by the Department of 
+Supervision, RBI for this purpose; and
+
+==========================================================================================
+Q04 | Rank 4 | 397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b.pdf | Candidate page 63
+Question: Can a lending service provider collect repayments into its own bank account?
+
+--- PDF PAGE 62 ---
+Reserve Bank of India (Commercial Banks - Capital Charge for Credit Risk – Standardised Approach) Directions, 2026 
+62 
+ 
+36. Currency Mismatches 
+(1) Where the credit protection is denominated in a currency different from that in 
+which the exposure is denominated – i.e., there is a currency mismatch – the amount 
+of the exposure deemed to be protected will be reduced by the application of a haircut 
+HFX using the following formula: 
+𝐺𝐺𝐴𝐴= 𝐺𝐺∗(1 −𝐻𝐻𝐹𝐹𝐹𝐹) 
+where;  
+G = nominal amount of the credit protection  
+HFX = haircut appropriate for currency mismatch between the credit 
+protection and underlying obligation.  
+(2) Banks using the supervisory haircuts shall apply a haircut for a 10-business day 
+holding period (assuming daily marking to market) of eight per cent for currency 
+mismatch. This haircut must be scaled up using the square root of time formula, 
+depending on the frequency of revaluation of the credit protection as described in 
+paragraph 37(8)(xii). 
+  
+37. Collateralised Transactions 
+(1) A Collateralised Transaction is one in which: 
+(i) banks have a credit exposure and that credit exposure is hedged in whole or in 
+part by collateral posted by a counterparty or by a third party on behalf of the 
+counterparty. Here, “counterparty” is used to denote a party to whom a bank 
+has an on- or off-balance sheet credit exposure.  
+(ii) banks have a specific lien on the collateral and the requirements of legal 
+certainty are met.  
+(2) Overall framework and minimum conditions 
+The framework allows banks to adopt either the simple approach, which substitutes 
+the risk weighting of the collateral for the risk weighting of the counterparty for the 
+collateralised portion of the exposure (generally subject to a 20 per cent floor), or the 
+comprehensive approach, which allows precise offset of collateral against exposures, 
+by effectively reducing the exposure amount by a volatility-adjusted value ascribed to 
+the collateral. Banks in India shall adopt the Comprehensive Approach. Under this
+
+--- PDF PAGE 63 ---
+Reserve Bank of India (Commercial Banks - Capital Charge for Credit Risk – Standardised Approach) Directions, 2026 
+63 
+ 
+approach, banks, which take eligible financial collateral (e.g., cash or securities, more 
+specifically defined below), are allowed to reduce their credit exposure to a 
+counterparty when calculating their capital requirements to take into account of the 
+risk mitigating effect of the collateral. Credit risk mitigation is allowed only on an 
+account- by-account basis, even within regulatory retail portfolio. However, before 
+capital relief shall be granted the standards set out below must be met:  
+(i) Banks that lend securities or post collateral must calculate capital requirements 
+for both of the following: (i) the credit risk or market risk of the securities, if this 
+remains with the bank; and (ii) the counterparty credit risk arising from the risk 
+that the borrower of the securities may default. 
+(ii) In addition to the general requirements for legal certainty, the legal mechanism 
+by which collateral is pledged or transferred must ensure that the bank has the 
+right to liquidate or take legal possession of it, in a timely manner, in the event 
+of the default, insolvency or bankruptcy (or one or more otherwise-defined 
+credit events set out in the transaction documentation) of the counterparty 
+(and, where applicable, of the custodian holding the collateral). Furthermore 
+banks must take all steps necessary to fulfil those requirements under the law 
+applicable to the bank’s interest in the collateral for obtaining and maintaining 
+an enforceable security interest, e.g. by registering it with a registrar, or for 
+exercising a right to net or set off in relation to the title transfer of the collateral.  
+(iii) Banks must have clear and robust procedures for the timely liquidation of 
+collateral to ensure that any legal conditions required for declaring the default 
+of the counterparty and liquidating the collateral are observed, and that 
+collateral can be liquidated promptly.  
+(iv) Where the collateral is held by a custodian, banks must take reasonable steps 
+to ensure that the custodian segregates the collateral from its own assets.  
+(v) Banks must ensure that sufficient resources are devoted to the orderly 
+operation of margin agreements with OTC derivative and securities- financing 
+counterparties banks, as measured by the timeliness and accuracy of its 
+outgoing calls and response time to incoming calls. Banks must have collateral 
+management policies in place to control, monitor and report the following to the 
+Board or one of its Committees:
+
+--- PDF PAGE 64 ---
+Reserve Bank of India (Commercial Banks - Capital Charge for Credit Risk – Standardised Approach) Directions, 2026 
+64 
+ 
+(a) the risk to which margin agreements expose them (such as the volatility 
+and liquidity of the securities exchanged as collateral), 
+(b) the concentration risk to particular types of collateral, 
+(c) the reuse of collateral (both cash and non-cash) including the potential 
+liquidity shortfalls resulting from the reuse of collateral received from 
+counterparties, and 
+(d) the surrender of rights on collateral posted to counterparties. 
+(3) A capital requirement shall be applied to a bank on either side of the collateralised 
+transaction: for example, both repos and reverse repos shall be subject to capital 
+requirements. Likewise, both sides of securities lending and borrowing transactions 
+shall be subject to explicit capital charges, as shall the posting of securities in 
+connection with a derivative exposure or other borrowing. 
+(4) Where a bank, acting as an agent, arranges, a SFT (ie., repurchase/ reverse 
+repurchase and securities lending/ borrowing transactions) between a customer and 
+a third party and provides a guarantee to the customer that the third party shall perform 
+on its obligations, then the risk to the bank is the same as if the bank hand entered 
+into the transaction as a principal. In such circumstances, a bank must calculate capital 
+requirements as if it were itself the principal. 
+(5) The Comprehensive Approach 
+(i) In the comprehensive approach, when taking collateral, banks will need to 
+calculate their adjusted exposure to a counterparty for capital adequacy purposes 
+in order to take account of the risk mitigating effects of that collateral. Banks are 
+required to adjust both the amount of the exposure to the counterparty and the 
+value of any collateral received in support of that counterparty to take account of 
+possible future fluctuations in the value of either, occasioned by market 
+movements. These adjustments are referred to as ‘haircuts’. The application of 
+haircuts will produce volatility adjusted amounts for both exposure and collateral. 
+The volatility adjusted amount for the exposure will be higher than the exposure 
+amount and the volatility adjusted amount for the collateral will be lower than the 
+collateral amount, unless either side of the transaction is cash. In other words, the 
+‘haircut’ for the exposure will be a premium factor and the ‘haircut’ for the collateral 
+will be a discount factor. It may be noted that the purpose underlying the application
+
+==========================================================================================
+Q04 | Rank 5 | 397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b.pdf | Candidate page 39
+Question: Can a lending service provider collect repayments into its own bank account?
+
+--- PDF PAGE 38 ---
+Reserve Bank of India (Commercial Banks - Capital Charge for Credit Risk – Standardised Approach) Directions, 2026 
+38 
+ 
+Explanation: Information used for this purpose is not strictly limited to a fund’s 
+mandate or national regulations governing like funds. It may also be drawn from 
+other disclosures of the fund. 
+(iii) To ensure that all underlying risks are taken into account (including CCR) and 
+that the MBA renders capital requirements no less than the LTA, the risk-
+weighted assets for the fund's exposures are calculated as the sum of the 
+following three items: 
+(a) Balance sheet exposures (i.e., the funds' assets) shall be risk weighted 
+assuming the underlying portfolios are invested to the maximum extent allowed 
+under the fund's mandate in those assets attracting the highest capital 
+requirements, and then progressively in those other assets implying lower 
+capital requirements. If more than one risk weight can be applied to a given 
+exposure, the maximum risk weight applicable must be used. 
+Illustration: For instance, for investments in corporate bonds with no ratings 
+restrictions, a risk weight of 150 per cent must be applied 
+(b) Whenever the underlying risk of a derivative exposure or an off-balance-sheet 
+item receives a risk weighting treatment under the risk based capital 
+requirements standard, the notional amount of the derivative position or of the 
+off-balance sheet exposure is risk weighted accordingly. 
+Explanation: If the underlying is unknown, the full notional amount of derivative 
+positions must be used for the calculation. If the notional amount of derivatives 
+is unknown, it shall be estimated conservatively using the maximum notional 
+amount of derivatives allowed under the mandate. 
+(c) CCR associated with the fund's derivative exposures. Till SA-CCR is 
+implemented, the CCR associated with the fund’s derivative exposures shall be 
+computed in terms of paragraph (18)(3)(iv) above.  
+(5) The fall-back approach (FBA) 
+Where neither the LTA nor the MBA is feasible, banks shall apply the FBA. Under FBA 
+the bank’s equity investment in the investee fund shall be subject to full capital 
+deduction from CET1 capital. 
+(6) Equity exposure to funds that invest in other funds (Fund of Funds)
+
+--- PDF PAGE 39 ---
+Reserve Bank of India (Commercial Banks - Capital Charge for Credit Risk – Standardised Approach) Directions, 2026 
+39 
+ 
+When a bank has equity exposure to Fund of Funds (FoF), then it shall first identify 
+the underlying exposures of its own investee fund to different other funds, either using 
+the LTA or the MBA. In the second step, it can determine the risk weights for the 
+investee fund’s exposures by using any of the three approaches prescribed above. 
+However, if the investee fund’s investee(s) have further investments in other funds, 
+i.e., the investee fund has also invested in a FoF, then it shall apply only the LTA for 
+determining the RWAs. If the necessary conditions for applying LTA are not met, then 
+the bank must apply FBA.  
+(7) Computation of RWA for Equity Exposures in Fund  
+i. For determining the capital requirement for its equity exposures in funds under the 
+LTA and MBA, a bank shall apply a leverage adjustment to the average risk weight 
+of the fund (Avg RWfund). In this context, Leverage (Lvg) is defined as the ratio of 
+total assets of the investee fund to its total equity, and Avg RWfund is obtained by 
+dividing the total risk-weighted assets of the fund as calculated under either LTA 
+or MBA by the total assets of the fund. In cases where the bank uses MBA, 
+Leverage shall be the maximum financial leverage permitted in the fund’s mandate 
+or in the SEBI regulations or regulations of the relevant financial sector regulator 
+governing the fund.  
+ii. The leverage adjustment, i.e., the product of Lvg and Avg RWfund, is subject to a 
+cap of risk weight equivalent to full capital deduction. 
+iii. Using Avg RWfund and taking into account the leverage of a fund (Lvg), the risk-
+weighted assets for a bank’s equity investment in a fund can be represented as 
+follows: 
+𝑅𝑅𝑅𝑅𝑅𝑅𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖= 𝐴𝐴𝐴𝐴𝐴𝐴𝐴𝐴𝐴𝐴𝑓𝑓𝑓𝑓𝑓𝑓𝑓𝑓∗𝐿𝐿𝐿𝐿𝐿𝐿∗𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒 𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖 𝑜𝑜𝑜𝑜 𝑡𝑡ℎ𝑒𝑒 𝑏𝑏𝑏𝑏𝑏𝑏𝑏𝑏 𝑖𝑖𝑖𝑖 𝑡𝑡ℎ𝑒𝑒 𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖 𝑓𝑓𝑓𝑓𝑓𝑓𝑓𝑓 
+(8) Partial use of an approach 
+A bank may use a combination of the three approaches when determining the capital 
+requirements for an equity investment in an individual fund, provided that the 
+conditions set out in paragraphs 18(1) to 18(7) are met. 
+(9) An illustration of the calculation of RWAs using the LTA and MBA as well as the 
+calculation of the leverage adjustment are provided in Appendix 2. 
+19. Specified Categories
+
+--- PDF PAGE 40 ---
+Reserve Bank of India (Commercial Banks - Capital Charge for Credit Risk – Standardised Approach) Directions, 2026 
+40 
+ 
+(1) Advances classified as ‘Capital market exposures’ other than direct equity 
+exposures as specified under paragraph 13 above, shall attract a 125 per cent risk 
+weight or risk weight as applicable to the counterparty, whichever is higher. 
+(2) A bank’s investment in security receipts shall be risk weighted at 150 per cent. 
+20. Unhedged Foreign Currency Exposure 
+(1) Bank exposures to entities with unhedged foreign currency exposures shall attract 
+incremental capital requirements, i.e. over and above the present capital requirements 
+as per the instructions contained in Chapter VII of the Reserve Bank of India 
+(Commercial Banks – Credit Risk Management) Directions, 2025, as under: 
+Table 18: Incremental capital for unhedged exposure 
+Potential Loss/EBID (%) 
+Incremental Capital Requirement 
+Upto to 75 per cent 
+0 
+More than 75 per cent 
+25 per cent increase in the risk weight 
+ 
+(2) For unhedged ‘retail and residential real estate exposures’ to individuals where 
+the lending currency differs from the currency of the borrower’s source of income, 
+banks shall apply a 1.5 times multiplier to the applicable risk weight, subject to a 
+maximum risk weight of 150 per cent. Natural and financial hedges are considered 
+sufficient only if they cover at least 90 per cent of the loan instalment.  
+Explanation: 
+(i) The risk weight treatment at paragraph 20(2) above shall be applicable for 
+exposures to individuals in cases where a bank, in terms of paragraph 61(1) of 
+the Reserve Bank of India (Commercial Banks – Credit Risk Management) 
+Directions, 2025, has exercised the option of exempting exposures to 
+individuals from calculation of UFCE.  
+(ii) For the purpose of risk weight treatment at paragraph 20(2) above, ‘retail and 
+residential real estate exposures’ shall include exposures to individuals that are 
+classified under paragraph 14 or 16.  
+(iii) Natural Hedge: An exposure shall be considered as naturally hedged only if 
+the offsetting exposure has the maturity / cash flow within the same accounting 
+year. For instance, export revenues (booked as receivable) may offset the 
+exchange risk arising out of repayment obligations of an external commercial
+
+==========================================================================================
+Q05 | Rank 1 | 170MD_7352c4e121.pdf | Candidate page 161
+Question: What cooling-off or look-up period must be provided for a digital loan?
+
+--- PDF PAGE 160 ---
+160 
+ 
+Annex XIII– Format of Key Facts Statement (KFS) 
+ 
+Part 1 (Interest rate and fees/charges) 
+ 
+1 
+Loan proposal/ account 
+No. 
+ 
+Type of Loan 
+ 
+2 
+Sanctioned Loan amount (in Rupees)  
+3 
+Disbursal schedule  
+(i) Disbursement in stages or 100% 
+upfront. 
+(ii) If it is stage wise, mention the clause of 
+loan agreement having relevant details 
+ 
+4 
+Loan term (year/months/days) 
+ 
+5 
+Instalment details 
+Type of instalments 
+Number of EPIs 
+EPI (₹) 
+ Commencement of 
+repayment, post sanction 
+ 
+ 
+ 
+ 
+6 
+Interest rate (%) and type (fixed or floating or hybrid)   
+7 
+Additional Information in case of Floating rate of interest 
+Referenc
+e 
+Benchm
+ark  
+Benchm
+ark 
+rate 
+(%) (B) 
+Spread 
+(%) 
+(S) 
+Final rate 
+(%) 
+R = (B) + 
+(S) 
+Reset 
+periodicity* 
+(Months) 
+Impact of change in 
+the reference 
+benchmark  
+(for 25 bps change in 
+‘R’, change in:) 
+B 
+S 
+ EPI (₹) 
+No. of 
+EPIs 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+8 
+Fee/ Charges (REs may disclose the amount net of any taxes such as GST) 
+ 
+Payable to the bank (A) 
+Payable to a third party 
+through the bank (B) 
+ 
+ 
+One-time/ 
+Recurring 
+Amount (in 
+₹) or 
+Percentage 
+(%) as 
+applicable 
+(Mention 
+frequency, 
+where 
+recurring) 
+One-
+time/Recu
+rring  
+Amount (in 
+₹) or 
+Percentage 
+(%) as 
+applicable 
+(Mention 
+frequency, 
+where 
+recurring) 
+(i) 
+Processing fees  
+ 
+ 
+ 
+ 
+(ii) 
+Insurance charges  
+ 
+ 
+ 
+ 
+(iii) 
+Valuation fees  
+ 
+ 
+ 
+ 
+(iv) 
+Any other (please 
+specify)
+
+--- PDF PAGE 161 ---
+161 
+ 
+9 
+Annual Percentage Rate (APR) (%) 
+(Please refer to the illustration in 
+paragraph 
+348(3)(i) 
+of 
+these 
+directions)  
+ 
+10 
+Details of Contingent Charges (in ₹ or %, as applicable) 
+(i) 
+Penal charges, if any, in case of delayed payment 
+ 
+(ii) 
+Other penal charges, if any 
+ 
+(iii) 
+Foreclosure charges, if applicable 
+ 
+(iv) 
+Charges for switching of loans from floating to fixed rate and vice versa  
+(v) 
+Any other charges (please specify) 
+ 
+*Fixed reset, other than on account of changes in credit profile 
+ 
+Part 2 (Other qualitative information) 
+1 
+Clause of Loan agreement relating to 
+engagement of recovery agents 
+ 
+2 
+Clause of Loan agreement which details 
+grievance redressal mechanism 
+ 
+3 
+Phone number and email id of the nodal 
+grievance redressal officer 
+(A bank may furnish generic email id, provided a 
+response is made within 1 working day) 
+ 
+4 
+Whether the loan is, or in future, subject to 
+transfer to other REs or securitisation (Yes/ 
+No) 
+ 
+5 
+In case of lending under collaborative lending arrangements (e.g., co-lending/ 
+outsourcing), following additional details may be furnished: 
+Name of the originating RE, 
+along 
+with 
+its 
+funding 
+proportion 
+Name of the partner RE along with its 
+proportion of funding  
+Blended rate of interest 
+ 
+ 
+ 
+6 
+In case of digital loans, following specific disclosures may be furnished: 
+(i) Cooling off/look-up period, in terms of the 
+bank’s approved policy, during which borrower 
+shall 
+not 
+be 
+charged 
+any 
+penalty 
+on 
+prepayment of loan 
+ 
+(ii) Details of LSP acting as recovery agent and 
+authorized to approach the borrower
+
+==========================================================================================
+Q05 | Rank 2 | 154MD_85f5fe0a53.pdf | Candidate page 22
+Question: What cooling-off or look-up period must be provided for a digital loan?
+
+--- PDF PAGE 21 ---
+21 
+ 
+communicated to the borrower through email / SMS before the recovery agent 
+contacts the borrower for recovery.  
+10.  Loan disbursal, servicing, and repayment 
+(1) Disbursement of loan by a bank shall always be made into the bank account of 
+the borrower except for disbursals covered exclusively under statutory or 
+regulatory mandate (of the Reserve Bank or of any other regulator), flow of 
+money between lenders for co-lending transactions and disbursals for specific 
+end use, provided the loan is disbursed directly into the bank account of the 
+end-beneficiary. The bank shall ensure that in no case, disbursal is made to a 
+third-party account, including the accounts of LSP, except as provided in this 
+Chapter.  
+Provided that, advances against salary, where the loan is disbursed directly to 
+the bank account of the borrower, but the repayment is from the corporate 
+employer, can be allowed subject to the condition that the loan is repaid by the 
+corporate employer by deducting the amount from the borrower’s salary. 
+However, it must be ensured that LSPs do not have any control over the flow 
+of funds directly or indirectly in such transactions and that repayment is directly 
+from the bank account of the employer to the bank. 
+Explanation: Co-lending arrangements shall be governed by the  the Reserve 
+Bank of India (Commercial Banks – Transfer and Distribution of Credit Risk) 
+Directions, 2025, subject to the condition that no third party other than the 
+lenders in a co-lending transaction shall have direct or indirect control over the 
+flow of funds at any point of time. 
+(2) A bank shall ensure that all loan servicing, repayment, etc. is executed by the 
+borrower directly in the bank’s account without any pass-through account / pool 
+account of any third party, including the accounts of LSP. 
+(3) The flow of funds between the bank accounts of the borrower and the bank 
+shall not be controlled either directly or indirectly by a third-party, including the 
+LSP. 
+(4) A bank shall ensure that any fees, charges, reimbursements, etc. payable to 
+LSP are paid directly by the bank and are not charged to or collected from the 
+borrowers separately by LSP.
+
+--- PDF PAGE 22 ---
+22 
+ 
+(5) In case of delinquent loans, a bank may deploy physical interface to recover 
+loans in cash, wherever necessary. In order to afford operational flexibility to 
+the bank, such transactions are exempted from the requirement of direct 
+repayment of loan in the bank’s account. However, any recovery by cash shall 
+be duly reflected in full in the borrower’s account on the same day and the bank 
+shall ensure that any fees, charges, etc., payable to LSPs for such recovery 
+are paid directly by the bank and are not charged by LSP to the borrower either 
+directly or indirectly from the recovery proceeds. 
+11. Cooling-off period 
+(1) The borrower shall be given an explicit option to exit a digital loan by paying 
+the principal and the proportionate APR without any penalty during an initial 
+“cooling-off period”. The cooling off period shall be determined by the bank in 
+terms of its credit policy, subject to the period so determined not being less 
+than one day. For borrower continuing with the loan even after cooling-off 
+period, pre-payment shall continue to be allowed as per the Reserve Bank of 
+India (Commercial Banks - Responsible Business Conduct) Directions, 2025. 
+(2) The bank may retain a reasonable one-time processing fee, if the customer 
+exits the loan during the cooling-off period. This, if applicable, shall be 
+disclosed to the customer upfront in KFS. 
+12. Grievance redressal  
+(1) A bank, and its LSP which has an interface with the borrower, shall designate 
+nodal grievance redressal officers to deal with digital lending related 
+complaints / issues raised by the borrower.  
+(2) Contact details of the nodal grievance redressal officers shall be prominently 
+displayed on the websites of the bank, its LSP and on the DLA, as well as in 
+the KFS provided to the borrower.  
+(3) The facility of lodging complaint shall also be made available on the DLA and 
+on the website as stated above. It is reiterated that responsibility of grievance 
+redressal shall continue to remain with the bank.  
+(4) If any complaint lodged by the borrower against the bank or the LSP engaged 
+by the bank is rejected wholly or partly by the bank, or the borrower is not 
+satisfied with the reply; or the borrower has not received any reply within 30
+
+--- PDF PAGE 23 ---
+23 
+ 
+days of receipt of complaint by the bank, the said borrower can lodge a 
+complaint 
+over 
+the 
+Complaint 
+Management 
+System 
+(CMS 
+- 
+https://cms.rbi.org.in/) portal under the Reserve Bank-Integrated Ombudsman 
+Scheme 
+(RB-IOS 
+- 
+Issued 
+vide 
+Notification 
+CEPD. 
+PRD. 
+No.S873/13.01.001/2021-22 dated November 12, 2021) or send a physical 
+complaint to “Centralised Receipt and Processing Centre, 4th Floor, Reserve 
+Bank of India, Sector -17, Central Vista, Chandigarh - 160017” as per the 
+grievance redressal mechanism prescribed by the Reserve Bank. This 
+information shall be suitably conveyed to the borrower. 
+C. Technology and Data Requirement 
+13. Collection, usage and sharing of data with third parties 
+(1) A bank shall ensure that any collection of data by its DLA and DLA of its LSP 
+is need-based and with prior and explicit consent of the borrower having audit 
+trail. In any case, the bank shall also ensure that DLA of the bank / LSP desist 
+from accessing mobile phone resources like file and media, contact list, call 
+logs, telephony functions, etc. A one-time access can be taken for camera, 
+microphone, location or any other facility necessary for the purpose of on-
+boarding / KYC requirements only, with the explicit consent of the borrower. 
+(2) The borrower shall be provided with an option to give or deny consent for use 
+of specific data, restrict disclosure to third parties, data retention, revoke 
+consent already granted to collect personal data and if required, make the bank 
+/ LSP delete / forget the data. 
+(3) The purpose of obtaining borrowers’ consent needs to be disclosed at each 
+stage of interface with the borrowers. 
+(4) Explicit consent of the borrower shall be taken before sharing personal 
+information with any third party, except for cases where such sharing is 
+required as per statutory or regulatory requirement. 
+14. Storage of data 
+(1) A bank shall ensure that LSP engaged by them do not store personal 
+information of borrower except some basic minimal data (viz., name, address, 
+contact details of the customer, etc.) that may be required to carry out their 
+operations or service within the scope of the bank-LSP agreement.
+
+==========================================================================================
+Q05 | Rank 3 | 170MD_7352c4e121.pdf | Candidate page 94
+Question: What cooling-off or look-up period must be provided for a digital loan?
+
+--- PDF PAGE 93 ---
+93 
+ 
+the procedure for disposal of loan proposals, with appropriate timelines, and institute 
+a suitable monitoring mechanism for reviewing applications pending beyond the 
+specified period. However, there shall not be any compromise on due diligence 
+requirements. The bank shall also make suitable disclosures on the timelines for 
+conveying credit decisions through its website, notice boards, product literature, etc. 
+330. The bank shall verify the loan applications within a reasonable period of time. If 
+additional details / documents are required, it shall intimate the same to the borrower 
+immediately. 
+331. In case of all categories of loans irrespective of any threshold limits, including 
+credit card applications, the bank shall convey in writing, the main reason(s) which, in 
+the opinion of the bank after due consideration, led to rejection of the loan applications 
+within the stipulated time. 
+A.3 Loan appraisal and terms / conditions 
+332. A bank shall ensure that there is proper assessment of credit application of the 
+borrower. The bank shall not use margin and security stipulation as a substitute for 
+due diligence on credit worthiness of the borrower. 
+333. The bank shall convey to the borrower the credit limit along with the terms and 
+conditions thereof and keep the borrower's acceptance of these terms and conditions 
+given with her / his full knowledge on record. 
+334. Terms and conditions and other caveats governing credit facilities arrived at after 
+negotiation by the bank and the borrower shall be reduced in writing and duly certified 
+by the authorised official. The bank shall invariably furnish a copy of the loan 
+agreement along with a copy each of all enclosures quoted in the loan agreement to 
+the borrower(s) at the time of sanction / disbursement of loan. 
+335. As far as possible, the loan agreement shall clearly stipulate credit facilities that 
+are solely at the discretion of the bank. These may include approval or disallowance 
+of facilities, such as, drawings beyond the sanctioned limits, honouring cheques issued 
+for the purpose other than specifically agreed to in the credit sanction, and disallowing 
+drawing on a borrowal account on its classification as a non-performing asset or on 
+account of non-compliance with the terms of sanction. It shall also be specifically 
+stated that the bank does not have an obligation to meet further requirements of the 
+borrowers on account of growth in business etc. without proper review of credit limits.
+
+--- PDF PAGE 94 ---
+94 
+ 
+336. In the case of lending under consortium arrangement, the participating banks 
+shall evolve procedures to complete appraisal of proposals in a time bound manner to 
+the extent feasible and communicate their decisions on financing or otherwise within 
+a reasonable time. 
+A.4 Disbursement of loans including changes in terms and conditions 
+337. The bank shall ensure timely disbursement of loans sanctioned in conformity with 
+the terms and conditions governing such sanction. The bank shall give notice of any 
+change in the terms and conditions including interest rates, service charges etc. It shall 
+also be ensured that changes in interest rates and charges are effected only 
+prospectively. 
+A.5 Post disbursement supervision 
+338. Post disbursement supervision by a bank, particularly in respect of loans up to 
+₹2 lakh, shall be constructive with a view to taking care of any "lender-related" genuine 
+difficulty that the borrower may face. 
+339. Before taking a decision to recall / accelerate payment or performance under the 
+agreement or seeking additional securities, the bank shall give notice to the 
+borrower(s) as specified in the loan agreement or a reasonable period if no such 
+condition exists in the loan agreement. 
+340. The bank shall release all securities on receiving payment of loan or realisation 
+of loan subject to any legitimate right or lien for any other claim it may have against 
+the borrower. If such right of set off is to be exercised, the borrower(s) shall be given 
+notice about the same with full particulars about the remaining claims and the 
+documents under which the bank is entitled to retain the securities till the relevant 
+claim is settled / paid. 
+A.6 General 
+341. The bank shall refrain from interference in the affairs of the borrower(s) except 
+for what is provided in the terms and conditions of the loan sanction documents (unless 
+new information, not earlier disclosed by the borrower, has come to the notice of the 
+bank).
+
+--- PDF PAGE 95 ---
+95 
+ 
+342. The bank shall not discriminate on grounds of sex, caste and religion in the matter 
+of lending. However, this does not preclude the bank from participating in credit-linked 
+schemes framed for weaker sections of the society. 
+343. In the matter of recovery of loans, the bank shall not resort to undue harassment, 
+viz., persistently bothering the borrower(s) at odd hours, use of muscle power for 
+recovery of loans, etc. 
+344. In case of receipt of request for transfer of borrowal account, either from the 
+borrower or from a bank / financial institution, which proposes to take-over the account, 
+the consent or otherwise, i.e., objection of the lending bank, if any, shall be conveyed 
+within 21 days from the date of receipt of request. 
+345. Fair Practices Code, based on the instructions outlined in this section, shall be 
+put in place in respect of all lending activities. The bank shall have the freedom of 
+drafting the Fair Practices Code, enhancing the scope of the instructions but in no way 
+sacrificing the spirit underlying the above instructions. For this purpose, the Board of 
+the bank or a Committee to which powers have been delegated by the Board27, shall 
+lay down a clear policy. 
+346. The Board or a Committee to which powers have been delegated by the Board28 
+shall also lay down an appropriate grievance redressal mechanism within the 
+organisation to resolve disputes arising in this regard. Such a mechanism shall ensure 
+that all disputes arising out of the decisions of the bank’s functionaries are heard and 
+disposed of at least at the next higher level. The Board or a Committee to which 
+powers have been delegated by the Board29 shall also provide for periodical review of 
+the compliance of the Fair Practices Code and the functioning of the grievance 
+redressal mechanism at various levels of controlling offices. A consolidated report of 
+such reviews shall be submitted to the Board at regular intervals, as shall be 
+prescribed by it. 
+347. The adoption of the Code, printing of necessary loan application forms and 
+circulation thereof among the branches and controlling offices shall also be duly 
+ 
+27 Substituted with effect from October 1, 2026, consequent to Reserve Bank of India (Commercial 
+Banks – Governance) Amendment Directions, 2026 dated July 14, 2026 
+28 Substituted with effect from October 1, 2026, consequent to Reserve Bank of India (Commercial 
+Banks – Governance) Amendment Directions, 2026 dated July 14, 2026 
+29 Substituted with effect from October 1, 2026, consequent to Reserve Bank of India (Commercial 
+Banks – Governance) Amendment Directions, 2026 dated July 14, 2026
+
+==========================================================================================
+Q05 | Rank 4 | 397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b.pdf | Candidate page 65
+Question: What cooling-off or look-up period must be provided for a digital loan?
+
+--- PDF PAGE 64 ---
+Reserve Bank of India (Commercial Banks - Capital Charge for Credit Risk – Standardised Approach) Directions, 2026 
+64 
+ 
+(a) the risk to which margin agreements expose them (such as the volatility 
+and liquidity of the securities exchanged as collateral), 
+(b) the concentration risk to particular types of collateral, 
+(c) the reuse of collateral (both cash and non-cash) including the potential 
+liquidity shortfalls resulting from the reuse of collateral received from 
+counterparties, and 
+(d) the surrender of rights on collateral posted to counterparties. 
+(3) A capital requirement shall be applied to a bank on either side of the collateralised 
+transaction: for example, both repos and reverse repos shall be subject to capital 
+requirements. Likewise, both sides of securities lending and borrowing transactions 
+shall be subject to explicit capital charges, as shall the posting of securities in 
+connection with a derivative exposure or other borrowing. 
+(4) Where a bank, acting as an agent, arranges, a SFT (ie., repurchase/ reverse 
+repurchase and securities lending/ borrowing transactions) between a customer and 
+a third party and provides a guarantee to the customer that the third party shall perform 
+on its obligations, then the risk to the bank is the same as if the bank hand entered 
+into the transaction as a principal. In such circumstances, a bank must calculate capital 
+requirements as if it were itself the principal. 
+(5) The Comprehensive Approach 
+(i) In the comprehensive approach, when taking collateral, banks will need to 
+calculate their adjusted exposure to a counterparty for capital adequacy purposes 
+in order to take account of the risk mitigating effects of that collateral. Banks are 
+required to adjust both the amount of the exposure to the counterparty and the 
+value of any collateral received in support of that counterparty to take account of 
+possible future fluctuations in the value of either, occasioned by market 
+movements. These adjustments are referred to as ‘haircuts’. The application of 
+haircuts will produce volatility adjusted amounts for both exposure and collateral. 
+The volatility adjusted amount for the exposure will be higher than the exposure 
+amount and the volatility adjusted amount for the collateral will be lower than the 
+collateral amount, unless either side of the transaction is cash. In other words, the 
+‘haircut’ for the exposure will be a premium factor and the ‘haircut’ for the collateral 
+will be a discount factor. It may be noted that the purpose underlying the application
+
+--- PDF PAGE 65 ---
+Reserve Bank of India (Commercial Banks - Capital Charge for Credit Risk – Standardised Approach) Directions, 2026 
+65 
+ 
+of haircut is to capture the market-related volatility inherent in the value of 
+exposures as well as of the eligible financial collaterals. Since the value of credit 
+exposures acquired by banks in the course of their banking operations, would not 
+be subject to market volatility, (since the loan disbursal / investment would be a 
+“cash” transaction) though the value of eligible financial collateral would be, the 
+haircut stipulated in paragraph 37(8) would apply in respect of credit transactions 
+only to the eligible collateral but not to the credit exposure of the bank. On the other 
+hand, exposures of banks, arising out of repo-style transactions would require 
+upward adjustment for volatility, as the value of security sold/lent/pledged in the 
+repo transaction, would be subject to market volatility. Hence, such exposures shall 
+attract haircut. 
+(ii) Additionally, where the exposure and collateral are held in different currencies an 
+additional downwards adjustment must be made to the volatility adjusted collateral 
+amount to take account of possible future fluctuations in exchange rates. 
+(iii) Where the volatility-adjusted exposure amount is greater than the volatility-
+adjusted collateral amount (including any further adjustment for foreign exchange 
+risk), banks shall calculate their risk-weighted assets as the difference between the 
+two multiplied by the risk weight of the counterparty. The framework for performing 
+calculations of capital requirement is indicated in paragraph 37(7). 
+(6) Eligible Financial Collateral 
+The following collateral instruments are eligible for recognition in the comprehensive 
+approach: 
+(i) Cash (as well as certificates of deposit or comparable instruments, including 
+fixed deposit receipts issued by the lending bank) on deposit with the bank 
+which is incurring the counterparty exposure. 
+(ii) Gold: Gold shall include both bullion and jewellery. However, the value of the 
+collateralised jewellery should be arrived at after notionally converting these to 
+99.99 purity. 
+(iii) Securities issued by Central and State Governments 
+(iv) Kisan Vikas Patra and National Savings Certificates provided no lock-in period 
+is operational and if they can be encashed within the holding period.
+
+--- PDF PAGE 66 ---
+Reserve Bank of India (Commercial Banks - Capital Charge for Credit Risk – Standardised Approach) Directions, 2026 
+66 
+ 
+(v) Life insurance policies with a declared surrender value of an insurance 
+company which is regulated by an insurance sector regulator. 
+(vi) Debt securities rated by a chosen Credit Rating Agency in respect of which 
+banks should be sufficiently confident about the market liquidity where these 
+are either: 
+(a) 
+Rated at least BB (-) when issued by foreign sovereigns 
+(b) 
+Rated at least BBB (-) when issued by public sector entities and other 
+entities (including banks and Primary Dealers); or 
+(c) 
+Rated at least A3 for short-term debt instruments. 
+Explanation: A debenture would meet the test of market liquidity if it is 
+traded on a recognised stock exchange(s) on at least 90 per cent of the 
+trading days during the preceding 365 days. Further, liquidity can be 
+evidenced in the trading during the previous one month in the recognised 
+stock exchange if there are a minimum of 25 trades of marketable lots in 
+securities of each issuer. 
+(vii) Debt Securities not rated by a chosen Credit Rating Agency in respect of which 
+banks should be sufficiently confident about the market liquidity where these 
+are: 
+(a) 
+issued by a bank; and 
+(b) 
+listed on a recognised exchange; and 
+(c) 
+classified as senior debt; and 
+(d) 
+all rated issues of the same seniority by the issuing bank are rated at least 
+BBB- or A3 by a chosen Credit Rating Agency; and 
+(e) 
+the bank holding the securities as collateral has no information to suggest 
+that the issue justifies a rating below BBB- or A3 (as applicable) and; 
+(f) 
+Banks should be sufficiently confident about the market liquidity of the 
+security. 
+(viii) Units of Mutual Funds regulated by the securities regulator of the jurisdiction 
+of the bank’s operation where: 
+(a) 
+a price for the units is publicly quoted daily i.e., where the daily NAV is 
+available in public domain; and
+
+==========================================================================================
+Q05 | Rank 5 | 397MD7DCC951F9F014A738C60E0FBC1A73D70_475c7a073b.pdf | Candidate page 61
+Question: What cooling-off or look-up period must be provided for a digital loan?
+
+--- PDF PAGE 60 ---
+Reserve Bank of India (Commercial Banks - Capital Charge for Credit Risk – Standardised Approach) Directions, 2026 
+60 
+ 
+(vi) In order for CRM techniques to provide protection, the credit quality of the 
+counterparty must not have a material positive correlation with the employed 
+CRM technique or with the resulting residual risks mentioned above.  
+Illustration: Securities issued by the counterparty or by any related group entity 
+would provide little protection and so would be ineligible as CRM instrument. 
+(vii) In the case where a bank has multiple CRM techniques covering a single 
+exposure (eg a bank has both collateral and a guarantee partially covering an 
+exposure), the bank must subdivide the exposure into portions covered by each 
+type of CRM technique (eg portion covered by collateral, portion covered by 
+guarantee) and the risk-weighted assets of each portion must be calculated 
+separately. When credit protection provided by a single protection provider has 
+differing maturities, they must be subdivided into separate protection as well.  
+34. Legal Certainty 
+In order for banks to obtain capital relief for any use of CRM techniques, all 
+documentation used in collateralised transactions, on-balance sheet netting 
+agreements and guarantees must be binding on all parties and legally enforceable in 
+all relevant jurisdictions. Banks must have conducted sufficient legal review, which 
+should be well documented, to verify this requirement. Such verification should have 
+a well-founded legal basis for reaching the conclusion about the binding nature and 
+enforceability of the documents. Banks should also undertake such further review as 
+necessary to ensure continuing enforceability. 
+35. Maturity Mismatch 
+(1) For the purpose of calculating risk-weighted assets, a maturity mismatch occurs 
+when the residual maturity of collateral is less than that of the underlying exposure. 
+Where there is a maturity mismatch and the CRM has an original maturity of less than 
+one year, the CRM is not recognised for capital purposes. In other cases where there 
+is a maturity mismatch, partial recognition is given to the CRM for regulatory capital 
+purposes as detailed below in paragraphs 35(3) to 34(4).  
+(2) In case of loans collateralised by the bank’s own deposits, even if the tenor of such 
+deposits is less than three months or deposits have maturity mismatch vis-à-vis the 
+tenor of the loan, the provisions of paragraph 35(1) regarding derecognition of
+
+--- PDF PAGE 61 ---
+Reserve Bank of India (Commercial Banks - Capital Charge for Credit Risk – Standardised Approach) Directions, 2026 
+61 
+ 
+collateral would not be attracted provided an explicit consent has been obtained from 
+the depositor (i.e. borrower) for adjusting the maturity proceeds of such deposits 
+against the outstanding loan or for renewal of such deposits till the full repayment of 
+the underlying loan.  
+(3) Definition of Maturity  
+The maturity of the underlying exposure and the maturity of the collateral should both 
+be defined conservatively. The effective maturity of the underlying should be gauged 
+as the longest possible remaining time before the counterparty is scheduled to fulfil its 
+obligation, taking into account any applicable grace period. For the collateral, 
+embedded options which may reduce the term of the collateral should be taken into 
+account so that the shortest possible effective maturity is used. The maturity relevant 
+here is the residual maturity. 
+(4) Risk Weights for Maturity Mismatches  
+(i) As outlined in paragraph 35(1), collateral with maturity mismatches are only 
+recognised when their original maturities are greater than or equal to one year. As 
+a result, the maturity of collateral for exposures with original maturities of less than 
+one year must be matched to be recognised. In all cases, collateral with maturity 
+mismatches will no longer be recognised when they have a residual maturity of 
+three months or less.  
+(ii) When there is a maturity mismatch with recognised credit risk mitigants (collateral, 
+on-balance sheet netting and guarantees) the following adjustment will be applied: 
+𝑃𝑃𝑎𝑎= 𝑃𝑃∗൬𝑡𝑡−0.25
+𝑇𝑇−0.25൰ 
+where:  
+Pa = value of the credit protection adjusted for maturity mismatch  
+P = credit protection (e.g. collateral amount, guarantee amount) adjusted 
+for any haircuts  
+t = min (T, residual maturity of the credit protection arrangement) expressed 
+in years  
+T = min (5, residual maturity of the exposure) expressed in years
+
+--- PDF PAGE 62 ---
+Reserve Bank of India (Commercial Banks - Capital Charge for Credit Risk – Standardised Approach) Directions, 2026 
+62 
+ 
+36. Currency Mismatches 
+(1) Where the credit protection is denominated in a currency different from that in 
+which the exposure is denominated – i.e., there is a currency mismatch – the amount 
+of the exposure deemed to be protected will be reduced by the application of a haircut 
+HFX using the following formula: 
+𝐺𝐺𝐴𝐴= 𝐺𝐺∗(1 −𝐻𝐻𝐹𝐹𝐹𝐹) 
+where;  
+G = nominal amount of the credit protection  
+HFX = haircut appropriate for currency mismatch between the credit 
+protection and underlying obligation.  
+(2) Banks using the supervisory haircuts shall apply a haircut for a 10-business day 
+holding period (assuming daily marking to market) of eight per cent for currency 
+mismatch. This haircut must be scaled up using the square root of time formula, 
+depending on the frequency of revaluation of the credit protection as described in 
+paragraph 37(8)(xii). 
+  
+37. Collateralised Transactions 
+(1) A Collateralised Transaction is one in which: 
+(i) banks have a credit exposure and that credit exposure is hedged in whole or in 
+part by collateral posted by a counterparty or by a third party on behalf of the 
+counterparty. Here, “counterparty” is used to denote a party to whom a bank 
+has an on- or off-balance sheet credit exposure.  
+(ii) banks have a specific lien on the collateral and the requirements of legal 
+certainty are met.  
+(2) Overall framework and minimum conditions 
+The framework allows banks to adopt either the simple approach, which substitutes 
+the risk weighting of the collateral for the risk weighting of the counterparty for the 
+collateralised portion of the exposure (generally subject to a 20 per cent floor), or the 
+comprehensive approach, which allows precise offset of collateral against exposures, 
+by effectively reducing the exposure amount by a volatility-adjusted value ascribed to 
+the collateral. Banks in India shall adopt the Comprehensive Approach. Under this
